@@ -12,7 +12,17 @@ member committed their own sections of this report.
 
 ## Summary
 
-> TODO(Noah Cha-Price): Summary
+Electrifying home heating is central to U.S. decarbonization plans, but households choose heating fuels under real economic constraints. This project asks how two of those constraints, the price of electricity and household income, relate to how many homes in each state are heated by electricity. The topic matters because heat pumps and other electric heating are expected to carry much of the shift away from gas, oil and propane, yet we know little about whether cheaper electricity or higher incomes are what separate high-electrification states from low ones. We built a curated, reproducible state-year panel for the 50 states from 2010 to 2024 that links three independent federal sources: residential electricity prices from the U.S. Energy Information Administration (EIA), real median household income from the Census Bureau (distributed by FRED), and the share of occupied housing units whose primary heating fuel is electricity from the American Community Survey (ACS table B25040). A fourth source, the chained CPI-U from the Bureau of Labor Statistics, puts prices into the same constant dollars as income.
+
+Our research questions are:
+
+How do residential electricity prices, real median household income and the electric-heating share vary across states and over 2010–2024?
+Within a given year, what relationships exist between price, income and the electric-heating share across states?
+Are changes in price and income within a state associated with changes in its electric-heating share?
+
+The project is primarily a data curation exercise. Every source is acquired by a script and verified with SHA-256 checksums. Each raw file is profiled for accuracy, completeness, timeliness and consistency before cleaning, and the cleaning rules respond to the specific issues that profiling found. The cleaned tables are joined on (state, year), and the integrated table is profiled again with checks that stop the workflow if the join loses or distorts data. A Snakemake workflow runs every step from acquisition to figures. The final table has all 750 state-years (50 states × 15 years) with no missing values; one price (Alaska 2016) that the EIA API no longer returns was restored from an archived EIA export after we verified the export matches the API for all other 749 state-years.
+
+Findings in brief. Between 2010 and 2024 the average state's electric-heating share rose from 31.4% to 37.2% of occupied homes, and it rose in 49 of 50 states. Real income grew by about a fifth while real prices were nearly flat. Across states, the relationships are strong: in every year, states with higher prices and states with higher incomes have lower electric-heating shares (Spearman correlations with price of −0.48 to −0.67). Within states over time, however, the association largely disappears: once persistent state differences and national trends are removed, a 10% higher price is associated with only about +0.2 percentage points of share, which is not statistically significant, and income shows no association. The cross-state pattern therefore reflects stable differences between states, such as climate and the availability of natural gas, more than responses to price or income changes. All results are associations, not causal effects. Details are in Findings.
 
 ## Data profile
 
@@ -134,11 +144,37 @@ Column definitions are in the data dictionary, [`data/DATA_DICTIONARY.md`](data/
 
 ## Findings
 
-> TODO(Noah Cha-Price): Findings
+Results are produced by scripts/analyze.py (summary in results/analysis/summary.md) and scripts/plot_figures.py. Prices are in 2025 dollars.
+
+RQ1: variation across states and over time. The average state's electric-heating share rose from 31.4% in 2010 to 37.2% in 2024, and the share rose in 49 of 50 states (largest increase Hawaii, +12.9 points; only Florida fell, −2.6 points from a very high 92%). Mean real income rose from about $71,000 to $85,800, while the mean real price was nearly flat (16.8 to 17.5 cents/kWh). Differences between states are far larger than changes within them (rq1_between_vs_within_sd.csv): the standard deviation of the share across state averages is 20.2 points, against 2.0 points within a typical state over 15 years, and the same pattern holds for price (5.5 vs. 1.0 cents).
+
+Trends in real price, real income and electric-heating share
+
+RQ2: relationships within a year. In every year, states with higher prices and states with higher incomes have lower electric-heating shares. Spearman correlations of share with price range from −0.48 to −0.67 and with income from −0.44 to −0.55 (rq2_cross_section_by_year.csv). In 2024 the highest shares are in low-price Southern states (Florida 90%, South Carolina 70%, Alabama 67%) and the lowest in higher-price Northern states (Vermont and New Hampshire about 12%). Price and income are themselves positively correlated (about +0.3 to +0.56), and in regressions with both, the price coefficient is significant at 5% in 7 of 15 years and income in 10 of 15.
+
+Electric-heating share against price and income across states, 2024
+
+RQ3: changes over time. Pooled across all years, a 10% higher real price is associated with a share about 2.7 points lower (p = 0.01) (rq3_models.csv). Once state fixed effects remove the stable differences between states and year effects remove national trends, the association becomes small and positive (+0.19 points per 10% higher price, p = 0.15) and income shows none (−0.02, p = 0.91). First differences give a similar small positive price association (+0.15, p = 0.007). The fixed-effects price estimate stays small and positive when 2020 is excluded, when nominal prices are used and when the 10 noisiest states are dropped; it is larger and significant only in the 2017-onward sample (+0.60, p = 0.04). With year effects, nominal and real prices give the same estimate, as expected, because the deflator is common to all states.
+
+Changes within each state, 2010 to 2024
+
+Interpretation. The strong negative cross-state relationships reflect persistent differences between states: warm Southern states have cheap electricity, lower incomes and long-standing electric heating, while cold Northern states have higher prices and rely on gas, oil and propane. Within a state, the share rises steadily almost everywhere regardless of how price and income move. This is consistent with heating-system turnover and heat-pump adoption driven by factors we do not measure. These are associations from 50 aggregated units, not causal effects.
 
 ## Future work
 
-> TODO(Noah Cha-Price): Future work
+Lessons learned. The most valuable step in the project was profiling before cleaning. The missing Alaska 2016 price, the 2020 5-year estimate and the change of deflator from CPI-U-RS to C-CPI-U were all discovered by profiling and would otherwise have silently distorted results. Writing explicit file contracts between stages let three people build acquisition, integration and analysis in parallel. Quality checks that stop the workflow, rather than only report, caught the Alaska gap the first time the pipeline ran on real data. We also learned that cross-checking an API against an archived export is a cheap way to verify accuracy, and that it surfaces revisions of preliminary data.
+
+What we would do differently. We would run the complete workflow on real data much earlier, because the most serious problems (mismatched file locations between stages, an acquisition rule that could overwrite committed raw data) appeared only when the stages were joined. We would also agree on the deflator and the year range before acquisition, since the switch from CPI-U-RS to C-CPI-U forced us to revisit cleaned tables, and we would write the quality checks for each source before downloading it so that every issue has a documented decision from the start.
+
+Better measures. B25040 measures the main heating fuel, not electricity use or heat-pump adoption. The ACS heating-fuel microdata (PUMS), EIA's Residential Energy Consumption Survey or utility heat-pump program data would measure electrification more directly. Replacing CPS-based state income with ACS median household income (table B19013) would put income and housing on the same survey.
+
+Confounders. The most important missing variables are climate (heating degree days from NOAA), natural gas prices and availability (EIA), housing age and type (ACS B25034, B25024) and state policy (e.g. heat-pump incentives from the DSIRE database). Adding them is feasible because all are published by state and year and would join on our existing key.
+
+Stronger analysis. Because the within-state association is weak, a natural next step is a design that can separate price effects from trends, for example comparing states around utility rate cases or policy changes, or adding lags so that heating-system choices can respond to prices over several years. A longer panel, or the 2009 and earlier ACS years, would also give the fixed-effects models more within-state variation to work with.
+
+Finer geography and uncertainty. County or PUMA data would reduce the ecological-inference problem and increase the sample. The analysis could propagate ACS margins of error, for example by simulation or by weighting observations by their precision, instead of only using them in a sensitivity check. Finally, a reader-facing dashboard of the state-year panel would let others explore the data without running the workflow.
+
+Curation improvements. The workflow could record the API responses' retrieval timestamps in machine-readable provenance (e.g. W3C PROV), run in a pinned container for full environment reproducibility, and automate re-acquisition on a schedule with a report of revised values, the way we found the 2025 EIA revisions.
 
 ## Challenges
 
@@ -160,7 +196,8 @@ Column definitions are in the data dictionary, [`data/DATA_DICTIONARY.md`](data/
   acquisition behind an explicit `--config acquire=1` switch, so the reproduce command can never overwrite the
   committed raw data, and re-tested until every output regenerated identically.
 
-> TODO(Noah Cha-Price): Challenges (their items)
+- **A small, dependent panel (Noah Cha-Price).** With 50 states and 15 years, observations within a state are not independent and power is limited. We used state and year fixed effects, first differences and state-clustered standard errors, and treated results as exploratory.
+- **Uneven measurement (Noah Cha-Price).** The 2020 ACS 5-year estimate, CPS method changes and survey margins of error could all drive results, so each became a sensitivity check rather than an ignored caveat.
 
 ## Reproducing
 
@@ -208,4 +245,6 @@ overwritten by accident. The steps run in this order (see the [`Snakefile`](Snak
 - Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). Array programming with NumPy. *Nature, 585*,
   357–362. https://doi.org/10.1038/s41586-020-2649-2
 - Reitz, K., et al. *Requests* (Version 2.32.3). https://requests.readthedocs.io/
-> TODO(Noah Cha-Price): References (software)
+- Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. Computing in Science & Engineering, 9(3), 90–95. https://doi.org/10.1109/MCSE.2007.55 (Version 3.9.2)
+- Seabold, S., & Perktold, J. (2010). statsmodels: Econometric and statistical modeling with Python. Proceedings of the 9th Python in Science Conference, 92–96. https://doi.org/10.25080/Majora-92bf1922-011 (Version 0.15.0)
+- Michener, W. K., Allard, S., Budden, A., et al. (2012). Participatory design of DataONE: Enabling cyberinfrastructure for the biological and environmental sciences. Ecological Informatics, 11, 5–15. https://doi.org/10.1016/j.ecoinf.2011.08.007
