@@ -1,0 +1,17 @@
+model,sample,term,coef,pp_per_10pct_increase,std_err,p_value,r_squared,n
+pooled,all years,log_price,-28.2014,-2.6879,11.173,0.0116,0.2702,750
+pooled,all years,log_income,-26.2222,-2.4992,12.3427,0.0336,0.2702,750
+year fixed effects,all years,log_price,-24.6438,-2.3488,11.844,0.0375,0.3148,750
+year fixed effects,all years,log_income,-39.748,-3.7884,16.1133,0.0136,0.3148,750
+state + year fixed effects,all years,log_price,1.9522,0.1861,1.3592,0.1509,0.9965,750
+state + year fixed effects,all years,log_income,-0.1722,-0.0164,1.5164,0.9096,0.9965,750
+first differences + year effects,consecutive years,log_price,1.6086,0.1533,0.5919,0.0066,0.1882,700
+first differences + year effects,consecutive years,log_income,-0.841,-0.0802,0.7791,0.2804,0.1882,700
+sensitivity: state + year FE,excluding 2020 (5-year ACS),log_price,2.1124,0.2013,1.3497,0.1176,0.9963,700
+sensitivity: state + year FE,excluding 2020 (5-year ACS),log_income,-0.072,-0.0069,1.5803,0.9637,0.9963,700
+sensitivity: state + year FE,2017 onward (CPS method change),log_price,6.2502,0.5957,3.0573,0.0409,0.9968,400
+sensitivity: state + year FE,2017 onward (CPS method change),log_income,-1.1332,-0.108,2.0524,0.5808,0.9968,400
+sensitivity: state + year FE,nominal price instead of real,log_price,1.9493,0.1858,1.3584,0.1513,0.9965,750
+sensitivity: state + year FE,nominal price instead of real,log_income,-0.172,-0.0164,1.5163,0.9097,0.9965,750
+sensitivity: state + year FE,excluding 10 states with noisiest share,log_price,2.1161,0.2017,1.4464,0.1435,0.9962,600
+sensitivity: state + year FE,excluding 10 states with noisiest share,log_income,-2.5214,-0.2403,1.3775,0.0672,0.9962,600

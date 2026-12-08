@@ -1,0 +1,801 @@
+state,state_abbr,year,real_median_income
+Alabama,AL,2010,58240
+Alabama,AL,2011,58770
+Alabama,AL,2012,58840
+Alabama,AL,2013,63290
+Alabama,AL,2014,55760
+Alabama,AL,2015,58740
+Alabama,AL,2016,61770
+Alabama,AL,2017,65390
+Alabama,AL,2018,62930
+Alabama,AL,2019,69790
+Alabama,AL,2020,67210
+Alabama,AL,2021,66970
+Alabama,AL,2022,65440
+Alabama,AL,2023,63760
+Alabama,AL,2024,66440
+Alabama,AL,2025,68410
+Alaska,AK,2010,82300
+Alaska,AK,2011,79250
+Alaska,AK,2012,86170
+Alaska,AK,2013,96940
+Alaska,AK,2014,89190
+Alaska,AK,2015,99130
+Alaska,AK,2016,99060
+Alaska,AK,2017,100300
+Alaska,AK,2018,86620
+Alaska,AK,2019,97350
+Alaska,AK,2020,91860
+Alaska,AK,2021,95450
+Alaska,AK,2022,98030
+Alaska,AK,2023,103200
+Alaska,AK,2024,92020
+Alaska,AK,2025,102500
+Arizona,AZ,2010,66720
+Arizona,AZ,2011,67090
+Arizona,AZ,2012,63690
+Arizona,AZ,2013,70370
+Arizona,AZ,2014,64960
+Arizona,AZ,2015,68960
+Arizona,AZ,2016,74700
+Arizona,AZ,2017,76750
+Arizona,AZ,2018,78490
+Arizona,AZ,2019,87770
+Arizona,AZ,2020,82450
+Arizona,AZ,2021,83320
+Arizona,AZ,2022,80230
+Arizona,AZ,2023,86890
+Arizona,AZ,2024,86430
+Arizona,AZ,2025,86570
+Arkansas,AR,2010,54900
+Arkansas,AR,2011,56990
+Arkansas,AR,2012,52820
+Arkansas,AR,2013,52670
+Arkansas,AR,2014,59240
+Arkansas,AR,2015,56480
+Arkansas,AR,2016,60060
+Arkansas,AR,2017,63960
+Arkansas,AR,2018,62740
+Arkansas,AR,2019,67730
+Arkansas,AR,2020,62410
+Arkansas,AR,2021,59740
+Arkansas,AR,2022,58960
+Arkansas,AR,2023,66480
+Arkansas,AR,2024,66130
+Arkansas,AR,2025,68060
+California,CA,2010,77230
+California,CA,2011,73640
+California,CA,2012,77190
+California,CA,2013,81320
+California,CA,2014,79770
+California,CA,2015,83990
+California,CA,2016,87170
+California,CA,2017,90040
+California,CA,2018,88830
+California,CA,2019,96990
+California,CA,2020,95440
+California,CA,2021,95970
+California,CA,2022,93170
+California,CA,2023,94470
+California,CA,2024,103200
+California,CA,2025,100800
+Colorado,CO,2010,85700
+Colorado,CO,2011,80900
+Colorado,CO,2012,77510
+Colorado,CO,2013,90840
+Colorado,CO,2014,80370
+Colorado,CO,2015,87890
+Colorado,CO,2016,92310
+Colorado,CO,2017,96400
+Colorado,CO,2018,92040
+Colorado,CO,2019,90030
+Colorado,CO,2020,103000
+Colorado,CO,2021,99940
+Colorado,CO,2022,98240
+Colorado,CO,2023,101600
+Colorado,CO,2024,108100
+Colorado,CO,2025,102500
+Connecticut,CT,2010,93900
+Connecticut,CT,2011,90270
+Connecticut,CT,2012,86980
+Connecticut,CT,2013,92680
+Connecticut,CT,2014,92530
+Connecticut,CT,2015,96200
+Connecticut,CT,2016,99320
+Connecticut,CT,2017,95530
+Connecticut,CT,2018,91760
+Connecticut,CT,2019,108400
+Connecticut,CT,2020,97620
+Connecticut,CT,2021,95240
+Connecticut,CT,2022,99100
+Connecticut,CT,2023,96960
+Connecticut,CT,2024,100200
+Connecticut,CT,2025,101400
+Delaware,DE,2010,78560
+Delaware,DE,2011,75430
+Delaware,DE,2012,66300
+Delaware,DE,2013,72350
+Delaware,DE,2014,75860
+Delaware,DE,2015,76230
+Delaware,DE,2016,75940
+Delaware,DE,2017,83510
+Delaware,DE,2018,81930
+Delaware,DE,2019,92140
+Delaware,DE,2020,86060
+Delaware,DE,2021,80810
+Delaware,DE,2022,88210
+Delaware,DE,2023,90760
+Delaware,DE,2024,87690
+Delaware,DE,2025,99800
+Florida,FL,2010,62700
+Florida,FL,2011,62240
+Florida,FL,2012,62370
+Florida,FL,2013,64920
+Florida,FL,2014,60850
+Florida,FL,2015,64440
+Florida,FL,2016,66950
+Florida,FL,2017,68250
+Florida,FL,2018,68860
+Florida,FL,2019,72480
+Florida,FL,2020,70990
+Florida,FL,2021,70270
+Florida,FL,2022,71400
+Florida,FL,2023,75900
+Florida,FL,2024,77110
+Florida,FL,2025,77920
+Georgia,GA,2010,62770
+Georgia,GA,2011,63440
+Georgia,GA,2012,65150
+Georgia,GA,2013,62860
+Georgia,GA,2014,65350
+Georgia,GA,2015,67000
+Georgia,GA,2016,70020
+Georgia,GA,2017,74550
+Georgia,GA,2018,70350
+Georgia,GA,2019,70320
+Georgia,GA,2020,72840
+Georgia,GA,2021,72350
+Georgia,GA,2022,73980
+Georgia,GA,2023,76120
+Georgia,GA,2024,83180
+Georgia,GA,2025,82100
+Hawaii,HI,2010,84710
+Hawaii,HI,2011,81480
+Hawaii,HI,2012,76170
+Hawaii,HI,2013,85920
+Hawaii,HI,2014,93930
+Hawaii,HI,2015,85150
+Hawaii,HI,2016,94360
+Hawaii,HI,2017,94620
+Hawaii,HI,2018,101000
+Hawaii,HI,2019,109300
+Hawaii,HI,2020,99340
+Hawaii,HI,2021,96700
+Hawaii,HI,2022,99410
+Hawaii,HI,2023,102300
+Hawaii,HI,2024,100700
+Hawaii,HI,2025,105100
+Idaho,ID,2010,66940
+Idaho,ID,2011,65490
+Idaho,ID,2012,64880
+Idaho,ID,2013,64830
+Idaho,ID,2014,70480
+Idaho,ID,2015,68130
+Idaho,ID,2016,74000
+Idaho,ID,2017,76490
+Idaho,ID,2018,74010
+Idaho,ID,2019,81950
+Idaho,ID,2020,82010
+Idaho,ID,2021,90490
+Idaho,ID,2022,79270
+Idaho,ID,2023,77690
+Idaho,ID,2024,83250
+Idaho,ID,2025,87840
+Illinois,IL,2010,72170
+Illinois,IL,2011,69880
+Illinois,IL,2012,70040
+Illinois,IL,2013,72140
+Illinois,IL,2014,72420
+Illinois,IL,2015,79730
+Illinois,IL,2016,80310
+Illinois,IL,2017,84810
+Illinois,IL,2018,88400
+Illinois,IL,2019,92390
+Illinois,IL,2020,91360
+Illinois,IL,2021,93240
+Illinois,IL,2022,85220
+Illinois,IL,2023,92310
+Illinois,IL,2024,85140
+Illinois,IL,2025,93270
+Indiana,IN,2010,65650
+Indiana,IN,2011,61330
+Indiana,IN,2012,62490
+Indiana,IN,2013,66150
+Indiana,IN,2014,63380
+Indiana,IN,2015,68610
+Indiana,IN,2016,73380
+Indiana,IN,2017,75550
+Indiana,IN,2018,75480
+Indiana,IN,2019,82820
+Indiana,IN,2020,82110
+Indiana,IN,2021,82570
+Indiana,IN,2022,76490
+Indiana,IN,2023,80850
+Indiana,IN,2024,78100
+Indiana,IN,2025,76180
+Iowa,IA,2010,69740
+Iowa,IA,2011,69300
+Iowa,IA,2012,72350
+Iowa,IA,2013,80460
+Iowa,IA,2014,76240
+Iowa,IA,2015,80320
+Iowa,IA,2016,77310
+Iowa,IA,2017,81590
+Iowa,IA,2018,86600
+Iowa,IA,2019,82030
+Iowa,IA,2020,84580
+Iowa,IA,2021,85210
+Iowa,IA,2022,83360
+Iowa,IA,2023,85000
+Iowa,IA,2024,86450
+Iowa,IA,2025,81890
+Kansas,KS,2010,65520
+Kansas,KS,2011,63680
+Kansas,KS,2012,67690
+Kansas,KS,2013,63960
+Kansas,KS,2014,70480
+Kansas,KS,2015,72410
+Kansas,KS,2016,74320
+Kansas,KS,2017,73150
+Kansas,KS,2018,80580
+Kansas,KS,2019,90840
+Kansas,KS,2020,89820
+Kansas,KS,2021,89380
+Kansas,KS,2022,79780
+Kansas,KS,2023,89180
+Kansas,KS,2024,88580
+Kansas,KS,2025,85540
+Kentucky,KY,2010,58480
+Kentucky,KY,2011,55000
+Kentucky,KY,2012,55620
+Kentucky,KY,2013,60030
+Kentucky,KY,2014,56430
+Kentucky,KY,2015,55940
+Kentucky,KY,2016,59350
+Kentucky,KY,2017,63860
+Kentucky,KY,2018,68750
+Kentucky,KY,2019,69120
+Kentucky,KY,2020,69750
+Kentucky,KY,2021,65440
+Kentucky,KY,2022,61030
+Kentucky,KY,2023,65150
+Kentucky,KY,2024,65970
+Kentucky,KY,2025,73750
+Louisiana,LA,2010,55910
+Louisiana,LA,2011,56100
+Louisiana,LA,2012,52910
+Louisiana,LA,2013,62100
+Louisiana,LA,2014,55930
+Louisiana,LA,2015,60610
+Louisiana,LA,2016,55200
+Louisiana,LA,2017,56010
+Louisiana,LA,2018,62980
+Louisiana,LA,2019,64210
+Louisiana,LA,2020,62910
+Louisiana,LA,2021,67300
+Louisiana,LA,2022,63710
+Louisiana,LA,2023,60600
+Louisiana,LA,2024,61800
+Louisiana,LA,2025,60670
+Maine,ME,2010,68190
+Maine,ME,2011,68570
+Maine,ME,2012,66550
+Maine,ME,2013,73510
+Maine,ME,2014,68200
+Maine,ME,2015,66990
+Maine,ME,2016,66530
+Maine,ME,2017,68540
+Maine,ME,2018,73930
+Maine,ME,2019,82640
+Maine,ME,2020,78280
+Maine,ME,2021,83690
+Maine,ME,2022,82100
+Maine,ME,2023,79620
+Maine,ME,2024,92670
+Maine,ME,2025,95150
+Maryland,MD,2010,91340
+Maryland,MD,2011,95040
+Maryland,MD,2012,97250
+Maryland,MD,2013,92760
+Maryland,MD,2014,100400
+Maryland,MD,2015,97130
+Maryland,MD,2016,96490
+Maryland,MD,2017,105500
+Maryland,MD,2018,108700
+Maryland,MD,2019,118700
+Maryland,MD,2020,116500
+Maryland,MD,2021,114500
+Maryland,MD,2022,118200
+Maryland,MD,2023,107200
+Maryland,MD,2024,112000
+Maryland,MD,2025,116300
+Massachusetts,MA,2010,86700
+Massachusetts,MA,2011,87370
+Massachusetts,MA,2012,86180
+Massachusetts,MA,2013,83640
+Massachusetts,MA,2014,83280
+Massachusetts,MA,2015,89560
+Massachusetts,MA,2016,94540
+Massachusetts,MA,2017,98020
+Massachusetts,MA,2018,108800
+Massachusetts,MA,2019,108900
+Massachusetts,MA,2020,107900
+Massachusetts,MA,2021,101800
+Massachusetts,MA,2022,102200
+Massachusetts,MA,2023,111900
+Massachusetts,MA,2024,115000
+Massachusetts,MA,2025,118500
+Michigan,MI,2010,65840
+Michigan,MI,2011,67450
+Michigan,MI,2012,67710
+Michigan,MI,2013,75660
+Michigan,MI,2014,68590
+Michigan,MI,2015,71540
+Michigan,MI,2016,74690
+Michigan,MI,2017,72510
+Michigan,MI,2018,76180
+Michigan,MI,2019,79630
+Michigan,MI,2020,79140
+Michigan,MI,2021,75870
+Michigan,MI,2022,75360
+Michigan,MI,2023,80890
+Michigan,MI,2024,80810
+Michigan,MI,2025,76800
+Minnesota,MN,2010,74440
+Minnesota,MN,2011,79790
+Minnesota,MN,2012,83660
+Minnesota,MN,2013,86040
+Minnesota,MN,2014,88680
+Minnesota,MN,2015,90710
+Minnesota,MN,2016,91860
+Minnesota,MN,2017,89960
+Minnesota,MN,2018,90510
+Minnesota,MN,2019,101100
+Minnesota,MN,2020,96790
+Minnesota,MN,2021,94630
+Minnesota,MN,2022,98730
+Minnesota,MN,2023,94960
+Minnesota,MN,2024,94160
+Minnesota,MN,2025,95160
+Mississippi,MS,2010,54290
+Mississippi,MS,2011,56700
+Mississippi,MS,2012,49600
+Mississippi,MS,2013,43250
+Mississippi,MS,2014,46850
+Mississippi,MS,2015,52840
+Mississippi,MS,2016,53770
+Mississippi,MS,2017,55640
+Mississippi,MS,2018,53910
+Mississippi,MS,2019,55620
+Mississippi,MS,2020,55470
+Mississippi,MS,2021,54870
+Mississippi,MS,2022,53100
+Mississippi,MS,2023,57880
+Mississippi,MS,2024,56990
+Mississippi,MS,2025,57840
+Missouri,MO,2010,65190
+Missouri,MO,2011,63160
+Missouri,MO,2012,67370
+Missouri,MO,2013,61930
+Missouri,MO,2014,74680
+Missouri,MO,2015,78130
+Missouri,MO,2016,71970
+Missouri,MO,2017,72680
+Missouri,MO,2018,77790
+Missouri,MO,2019,75250
+Missouri,MO,2020,76420
+Missouri,MO,2021,74810
+Missouri,MO,2022,78120
+Missouri,MO,2023,82290
+Missouri,MO,2024,79470
+Missouri,MO,2025,84700
+Montana,MT,2010,58730
+Montana,MT,2011,55580
+Montana,MT,2012,61040
+Montana,MT,2013,57780
+Montana,MT,2014,67390
+Montana,MT,2015,67830
+Montana,MT,2016,74670
+Montana,MT,2017,73800
+Montana,MT,2018,72690
+Montana,MT,2019,74750
+Montana,MT,2020,69740
+Montana,MT,2021,76470
+Montana,MT,2022,79710
+Montana,MT,2023,83270
+Montana,MT,2024,83620
+Montana,MT,2025,86770
+Nebraska,NE,2010,74700
+Nebraska,NE,2011,76750
+Nebraska,NE,2012,70660
+Nebraska,NE,2013,77080
+Nebraska,NE,2014,75000
+Nebraska,NE,2015,79810
+Nebraska,NE,2016,77670
+Nebraska,NE,2017,76600
+Nebraska,NE,2018,85160
+Nebraska,NE,2019,90740
+Nebraska,NE,2020,88790
+Nebraska,NE,2021,91890
+Nebraska,NE,2022,85600
+Nebraska,NE,2023,93750
+Nebraska,NE,2024,87870
+Nebraska,NE,2025,100600
+Nevada,NV,2010,72850
+Nevada,NV,2011,64920
+Nevada,NV,2012,64080
+Nevada,NV,2013,69350
+Nevada,NV,2014,65780
+Nevada,NV,2015,68640
+Nevada,NV,2016,72510
+Nevada,NV,2017,74620
+Nevada,NV,2018,77960
+Nevada,NV,2019,88050
+Nevada,NV,2020,75170
+Nevada,NV,2021,75690
+Nevada,NV,2022,79000
+Nevada,NV,2023,85470
+Nevada,NV,2024,81990
+Nevada,NV,2025,88880
+New Hampshire,NH,2010,94800
+New Hampshire,NH,2011,90910
+New Hampshire,NH,2012,91810
+New Hampshire,NH,2013,92430
+New Hampshire,NH,2014,96800
+New Hampshire,NH,2015,99880
+New Hampshire,NH,2016,99760
+New Hampshire,NH,2017,97230
+New Hampshire,NH,2018,102500
+New Hampshire,NH,2019,107900
+New Hampshire,NH,2020,109300
+New Hampshire,NH,2021,104500
+New Hampshire,NH,2022,92820
+New Hampshire,NH,2023,103800
+New Hampshire,NH,2024,113300
+New Hampshire,NH,2025,112100
+New Jersey,NJ,2010,89590
+New Jersey,NJ,2011,86020
+New Jersey,NJ,2012,90290
+New Jersey,NJ,2013,85280
+New Jersey,NJ,2014,86040
+New Jersey,NJ,2015,90220
+New Jersey,NJ,2016,89570
+New Jersey,NJ,2017,91590
+New Jersey,NJ,2018,93480
+New Jersey,NJ,2019,108900
+New Jersey,NJ,2020,105100
+New Jersey,NJ,2021,104200
+New Jersey,NJ,2022,100900
+New Jersey,NJ,2023,96270
+New Jersey,NJ,2024,106200
+New Jersey,NJ,2025,111400
+New Mexico,NM,2010,64220
+New Mexico,NM,2011,57930
+New Mexico,NM,2012,58790
+New Mexico,NM,2013,53730
+New Mexico,NM,2014,61570
+New Mexico,NM,2015,59550
+New Mexico,NM,2016,63380
+New Mexico,NM,2017,58630
+New Mexico,NM,2018,60850
+New Mexico,NM,2019,65960
+New Mexico,NM,2020,62560
+New Mexico,NM,2021,62900
+New Mexico,NM,2022,61630
+New Mexico,NM,2023,64100
+New Mexico,NM,2024,64200
+New Mexico,NM,2025,67620
+New York,NY,2010,70830
+New York,NY,2011,69870
+New York,NY,2012,64550
+New York,NY,2013,66830
+New York,NY,2014,71630
+New York,NY,2015,76550
+New York,NY,2016,80370
+New York,NY,2017,79120
+New York,NY,2018,84780
+New York,NY,2019,89230
+New York,NY,2020,84380
+New York,NY,2021,85780
+New York,NY,2022,82910
+New York,NY,2023,85780
+New York,NY,2024,88610
+New York,NY,2025,86900
+North Carolina,NC,2010,62360
+North Carolina,NC,2011,62380
+North Carolina,NC,2012,56250
+North Carolina,NC,2013,61980
+North Carolina,NC,2014,61700
+North Carolina,NC,2015,67040
+North Carolina,NC,2016,70330
+North Carolina,NC,2017,63700
+North Carolina,NC,2018,67260
+North Carolina,NC,2019,75950
+North Carolina,NC,2020,74270
+North Carolina,NC,2021,73990
+North Carolina,NC,2022,71080
+North Carolina,NC,2023,72120
+North Carolina,NC,2024,68490
+North Carolina,NC,2025,80250
+North Dakota,ND,2010,72570
+North Dakota,ND,2011,77770
+North Dakota,ND,2012,75500
+North Dakota,ND,2013,79120
+North Dakota,ND,2014,80090
+North Dakota,ND,2015,75780
+North Dakota,ND,2016,78730
+North Dakota,ND,2017,77350
+North Dakota,ND,2018,83810
+North Dakota,ND,2019,86970
+North Dakota,ND,2020,78800
+North Dakota,ND,2021,81040
+North Dakota,ND,2022,85980
+North Dakota,ND,2023,80900
+North Dakota,ND,2024,88980
+North Dakota,ND,2025,85060
+Ohio,OH,2010,65290
+Ohio,OH,2011,61610
+Ohio,OH,2012,60070
+Ohio,OH,2013,67880
+Ohio,OH,2014,65470
+Ohio,OH,2015,70350
+Ohio,OH,2016,70620
+Ohio,OH,2017,78020
+Ohio,OH,2018,77670
+Ohio,OH,2019,80300
+Ohio,OH,2020,74210
+Ohio,OH,2021,73750
+Ohio,OH,2022,73750
+Ohio,OH,2023,77540
+Ohio,OH,2024,81210
+Ohio,OH,2025,85150
+Oklahoma,OK,2010,61330
+Oklahoma,OK,2011,66860
+Oklahoma,OK,2012,65530
+Oklahoma,OK,2013,61750
+Oklahoma,OK,2014,62250
+Oklahoma,OK,2015,62130
+Oklahoma,OK,2016,66640
+Oklahoma,OK,2017,66700
+Oklahoma,OK,2018,68600
+Oklahoma,OK,2019,73760
+Oklahoma,OK,2020,64490
+Oklahoma,OK,2021,70700
+Oklahoma,OK,2022,69300
+Oklahoma,OK,2023,70770
+Oklahoma,OK,2024,66470
+Oklahoma,OK,2025,75390
+Oregon,OR,2010,72000
+Oregon,OR,2011,71100
+Oregon,OR,2012,70090
+Oregon,OR,2013,65540
+Oregon,OR,2014,77650
+Oregon,OR,2015,80290
+Oregon,OR,2016,77360
+Oregon,OR,2017,80350
+Oregon,OR,2018,87160
+Oregon,OR,2019,92410
+Oregon,OR,2020,94460
+Oregon,OR,2021,96300
+Oregon,OR,2022,94790
+Oregon,OR,2023,93280
+Oregon,OR,2024,91720
+Oregon,OR,2025,92740
+Pennsylvania,PA,2010,68740
+Pennsylvania,PA,2011,68870
+Pennsylvania,PA,2012,70270
+Pennsylvania,PA,2013,73780
+Pennsylvania,PA,2014,72760
+Pennsylvania,PA,2015,79700
+Pennsylvania,PA,2016,79770
+Pennsylvania,PA,2017,78790
+Pennsylvania,PA,2018,81310
+Pennsylvania,PA,2019,87650
+Pennsylvania,PA,2020,87000
+Pennsylvania,PA,2021,85440
+Pennsylvania,PA,2022,78870
+Pennsylvania,PA,2023,83900
+Pennsylvania,PA,2024,81600
+Pennsylvania,PA,2025,85880
+Rhode Island,RI,2010,73450
+Rhode Island,RI,2011,67660
+Rhode Island,RI,2012,75900
+Rhode Island,RI,2013,75340
+Rhode Island,RI,2014,77330
+Rhode Island,RI,2015,73510
+Rhode Island,RI,2016,80490
+Rhode Island,RI,2017,84080
+Rhode Island,RI,2018,78470
+Rhode Island,RI,2019,87120
+Rhode Island,RI,2020,98540
+Rhode Island,RI,2021,88210
+Rhode Island,RI,2022,88100
+Rhode Island,RI,2023,86050
+Rhode Island,RI,2024,93610
+Rhode Island,RI,2025,96880
+South Carolina,SC,2010,59330
+South Carolina,SC,2011,55310
+South Carolina,SC,2012,60110
+South Carolina,SC,2013,58270
+South Carolina,SC,2014,59250
+South Carolina,SC,2015,61190
+South Carolina,SC,2016,71080
+South Carolina,SC,2017,70110
+South Carolina,SC,2018,72390
+South Carolina,SC,2019,77030
+South Carolina,SC,2020,74160
+South Carolina,SC,2021,73580
+South Carolina,SC,2022,67470
+South Carolina,SC,2023,72640
+South Carolina,SC,2024,77920
+South Carolina,SC,2025,82320
+South Dakota,SD,2010,64530
+South Dakota,SD,2011,65160
+South Dakota,SD,2012,66900
+South Dakota,SD,2013,71440
+South Dakota,SD,2014,69970
+South Dakota,SD,2015,72670
+South Dakota,SD,2016,75160
+South Dakota,SD,2017,73170
+South Dakota,SD,2018,74940
+South Dakota,SD,2019,79790
+South Dakota,SD,2020,86260
+South Dakota,SD,2021,86930
+South Dakota,SD,2022,73380
+South Dakota,SD,2023,85930
+South Dakota,SD,2024,80820
+South Dakota,SD,2025,82460
+Tennessee,TN,2010,54910
+Tennessee,TN,2011,58340
+Tennessee,TN,2012,58210
+Tennessee,TN,2013,58000
+Tennessee,TN,2014,57650
+Tennessee,TN,2015,62470
+Tennessee,TN,2016,67170
+Tennessee,TN,2017,71100
+Tennessee,TN,2018,70650
+Tennessee,TN,2019,70320
+Tennessee,TN,2020,67570
+Tennessee,TN,2021,73130
+Tennessee,TN,2022,71420
+Tennessee,TN,2023,76420
+Tennessee,TN,2024,77320
+Tennessee,TN,2025,75250
+Texas,TX,2010,67250
+Texas,TX,2011,67680
+Texas,TX,2012,70300
+Texas,TX,2013,68760
+Texas,TX,2014,71050
+Texas,TX,2015,74530
+Texas,TX,2016,76070
+Texas,TX,2017,77250
+Texas,TX,2018,75340
+Texas,TX,2019,83750
+Texas,TX,2020,84070
+Texas,TX,2021,79300
+Texas,TX,2022,81520
+Texas,TX,2023,83110
+Texas,TX,2024,83290
+Texas,TX,2025,85060
+Utah,UT,2010,80670
+Utah,UT,2011,76580
+Utah,UT,2012,78980
+Utah,UT,2013,81650
+Utah,UT,2014,83590
+Utah,UT,2015,87450
+Utah,UT,2016,88280
+Utah,UT,2017,89720
+Utah,UT,2018,97120
+Utah,UT,2019,105000
+Utah,UT,2020,103200
+Utah,UT,2021,103100
+Utah,UT,2022,104600
+Utah,UT,2023,106400
+Utah,UT,2024,105900
+Utah,UT,2025,102900
+Vermont,VT,2010,79570
+Vermont,VT,2011,71570
+Vermont,VT,2012,75250
+Vermont,VT,2013,87630
+Vermont,VT,2014,80060
+Vermont,VT,2015,78520
+Vermont,VT,2016,79590
+Vermont,VT,2017,81870
+Vermont,VT,2018,88300
+Vermont,VT,2019,92270
+Vermont,VT,2020,82660
+Vermont,VT,2021,89500
+Vermont,VT,2022,78850
+Vermont,VT,2023,89550
+Vermont,VT,2024,86560
+Vermont,VT,2025,95290
+Virginia,VA,2010,85890
+Virginia,VA,2011,86410
+Virginia,VA,2012,87500
+Virginia,VA,2013,88160
+Virginia,VA,2014,87250
+Virginia,VA,2015,81150
+Virginia,VA,2016,86930
+Virginia,VA,2017,91040
+Virginia,VA,2018,97230
+Virginia,VA,2019,101000
+Virginia,VA,2020,101000
+Virginia,VA,2021,94430
+Virginia,VA,2022,93030
+Virginia,VA,2023,101400
+Virginia,VA,2024,99930
+Virginia,VA,2025,100000
+Washington,WA,2010,79910
+Washington,WA,2011,78450
+Washington,WA,2012,84190
+Washington,WA,2013,85500
+Washington,WA,2014,77900
+Washington,WA,2015,88750
+Washington,WA,2016,91980
+Washington,WA,2017,91970
+Washington,WA,2018,100500
+Washington,WA,2019,102400
+Washington,WA,2020,99990
+Washington,WA,2021,103100
+Washington,WA,2022,97680
+Washington,WA,2023,98220
+Washington,WA,2024,98340
+Washington,WA,2025,112600
+West Virginia,WV,2010,60860
+West Virginia,WV,2011,57710
+West Virginia,WV,2012,58960
+West Virginia,WV,2013,57610
+West Virginia,WV,2014,52160
+West Virginia,WV,2015,56520
+West Virginia,WV,2016,58020
+West Virginia,WV,2017,60370
+West Virginia,WV,2018,63730
+West Virginia,WV,2019,66690
+West Virginia,WV,2020,63870
+West Virginia,WV,2021,55100
+West Virginia,WV,2022,57300
+West Virginia,WV,2023,63500
+West Virginia,WV,2024,64350
+West Virginia,WV,2025,61770
+Wisconsin,WI,2010,71640
+Wisconsin,WI,2011,71840
+Wisconsin,WI,2012,71860
+Wisconsin,WI,2013,69190
+Wisconsin,WI,2014,76600
+Wisconsin,WI,2015,73150
+Wisconsin,WI,2016,78250
+Wisconsin,WI,2017,81610
+Wisconsin,WI,2018,78930
+Wisconsin,WI,2019,83640
+Wisconsin,WI,2020,82840
+Wisconsin,WI,2021,82280
+Wisconsin,WI,2022,80100
+Wisconsin,WI,2023,83770
+Wisconsin,WI,2024,84160
+Wisconsin,WI,2025,88020
+Wyoming,WY,2010,74270
+Wyoming,WY,2011,75220
+Wyoming,WY,2012,77860
+Wyoming,WY,2013,90210
+Wyoming,WY,2014,73450
+Wyoming,WY,2015,80410
+Wyoming,WY,2016,75650
+Wyoming,WY,2017,76540
+Wyoming,WY,2018,78810
+Wyoming,WY,2019,80890
+Wyoming,WY,2020,80440
+Wyoming,WY,2021,83590
+Wyoming,WY,2022,79840
+Wyoming,WY,2023,81160
+Wyoming,WY,2024,80270
+Wyoming,WY,2025,81030

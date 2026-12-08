@@ -1,0 +1,101 @@
+source,state,year,reason
+EIA,Alabama,2025,year outside 2010-2024 study window
+EIA,Alaska,2025,year outside 2010-2024 study window
+EIA,Arizona,2025,year outside 2010-2024 study window
+EIA,Arkansas,2025,year outside 2010-2024 study window
+EIA,California,2025,year outside 2010-2024 study window
+EIA,Colorado,2025,year outside 2010-2024 study window
+EIA,Connecticut,2025,year outside 2010-2024 study window
+EIA,Delaware,2025,year outside 2010-2024 study window
+EIA,Florida,2025,year outside 2010-2024 study window
+EIA,Georgia,2025,year outside 2010-2024 study window
+EIA,Hawaii,2025,year outside 2010-2024 study window
+EIA,Idaho,2025,year outside 2010-2024 study window
+EIA,Illinois,2025,year outside 2010-2024 study window
+EIA,Indiana,2025,year outside 2010-2024 study window
+EIA,Iowa,2025,year outside 2010-2024 study window
+EIA,Kansas,2025,year outside 2010-2024 study window
+EIA,Kentucky,2025,year outside 2010-2024 study window
+EIA,Louisiana,2025,year outside 2010-2024 study window
+EIA,Maine,2025,year outside 2010-2024 study window
+EIA,Maryland,2025,year outside 2010-2024 study window
+EIA,Massachusetts,2025,year outside 2010-2024 study window
+EIA,Michigan,2025,year outside 2010-2024 study window
+EIA,Minnesota,2025,year outside 2010-2024 study window
+EIA,Mississippi,2025,year outside 2010-2024 study window
+EIA,Missouri,2025,year outside 2010-2024 study window
+EIA,Montana,2025,year outside 2010-2024 study window
+EIA,Nebraska,2025,year outside 2010-2024 study window
+EIA,Nevada,2025,year outside 2010-2024 study window
+EIA,New Hampshire,2025,year outside 2010-2024 study window
+EIA,New Jersey,2025,year outside 2010-2024 study window
+EIA,New Mexico,2025,year outside 2010-2024 study window
+EIA,New York,2025,year outside 2010-2024 study window
+EIA,North Carolina,2025,year outside 2010-2024 study window
+EIA,North Dakota,2025,year outside 2010-2024 study window
+EIA,Ohio,2025,year outside 2010-2024 study window
+EIA,Oklahoma,2025,year outside 2010-2024 study window
+EIA,Oregon,2025,year outside 2010-2024 study window
+EIA,Pennsylvania,2025,year outside 2010-2024 study window
+EIA,Rhode Island,2025,year outside 2010-2024 study window
+EIA,South Carolina,2025,year outside 2010-2024 study window
+EIA,South Dakota,2025,year outside 2010-2024 study window
+EIA,Tennessee,2025,year outside 2010-2024 study window
+EIA,Texas,2025,year outside 2010-2024 study window
+EIA,Utah,2025,year outside 2010-2024 study window
+EIA,Vermont,2025,year outside 2010-2024 study window
+EIA,Virginia,2025,year outside 2010-2024 study window
+EIA,Washington,2025,year outside 2010-2024 study window
+EIA,West Virginia,2025,year outside 2010-2024 study window
+EIA,Wisconsin,2025,year outside 2010-2024 study window
+EIA,Wyoming,2025,year outside 2010-2024 study window
+FRED,Alabama,2025,year outside 2010-2024 study window
+FRED,Alaska,2025,year outside 2010-2024 study window
+FRED,Arizona,2025,year outside 2010-2024 study window
+FRED,Arkansas,2025,year outside 2010-2024 study window
+FRED,California,2025,year outside 2010-2024 study window
+FRED,Colorado,2025,year outside 2010-2024 study window
+FRED,Connecticut,2025,year outside 2010-2024 study window
+FRED,Delaware,2025,year outside 2010-2024 study window
+FRED,Florida,2025,year outside 2010-2024 study window
+FRED,Georgia,2025,year outside 2010-2024 study window
+FRED,Hawaii,2025,year outside 2010-2024 study window
+FRED,Idaho,2025,year outside 2010-2024 study window
+FRED,Illinois,2025,year outside 2010-2024 study window
+FRED,Indiana,2025,year outside 2010-2024 study window
+FRED,Iowa,2025,year outside 2010-2024 study window
+FRED,Kansas,2025,year outside 2010-2024 study window
+FRED,Kentucky,2025,year outside 2010-2024 study window
+FRED,Louisiana,2025,year outside 2010-2024 study window
+FRED,Maine,2025,year outside 2010-2024 study window
+FRED,Maryland,2025,year outside 2010-2024 study window
+FRED,Massachusetts,2025,year outside 2010-2024 study window
+FRED,Michigan,2025,year outside 2010-2024 study window
+FRED,Minnesota,2025,year outside 2010-2024 study window
+FRED,Mississippi,2025,year outside 2010-2024 study window
+FRED,Missouri,2025,year outside 2010-2024 study window
+FRED,Montana,2025,year outside 2010-2024 study window
+FRED,Nebraska,2025,year outside 2010-2024 study window
+FRED,Nevada,2025,year outside 2010-2024 study window
+FRED,New Hampshire,2025,year outside 2010-2024 study window
+FRED,New Jersey,2025,year outside 2010-2024 study window
+FRED,New Mexico,2025,year outside 2010-2024 study window
+FRED,New York,2025,year outside 2010-2024 study window
+FRED,North Carolina,2025,year outside 2010-2024 study window
+FRED,North Dakota,2025,year outside 2010-2024 study window
+FRED,Ohio,2025,year outside 2010-2024 study window
+FRED,Oklahoma,2025,year outside 2010-2024 study window
+FRED,Oregon,2025,year outside 2010-2024 study window
+FRED,Pennsylvania,2025,year outside 2010-2024 study window
+FRED,Rhode Island,2025,year outside 2010-2024 study window
+FRED,South Carolina,2025,year outside 2010-2024 study window
+FRED,South Dakota,2025,year outside 2010-2024 study window
+FRED,Tennessee,2025,year outside 2010-2024 study window
+FRED,Texas,2025,year outside 2010-2024 study window
+FRED,Utah,2025,year outside 2010-2024 study window
+FRED,Vermont,2025,year outside 2010-2024 study window
+FRED,Virginia,2025,year outside 2010-2024 study window
+FRED,Washington,2025,year outside 2010-2024 study window
+FRED,West Virginia,2025,year outside 2010-2024 study window
+FRED,Wisconsin,2025,year outside 2010-2024 study window
+FRED,Wyoming,2025,year outside 2010-2024 study window

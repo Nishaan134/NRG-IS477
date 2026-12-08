@@ -1,0 +1,801 @@
+state,state_abbr,year,price_cents_kwh,price_source
+Alabama,AL,2010,10.67,eia_api
+Alabama,AL,2011,11.09,eia_api
+Alabama,AL,2012,11.4,eia_api
+Alabama,AL,2013,11.26,eia_api
+Alabama,AL,2014,11.48,eia_api
+Alabama,AL,2015,11.7,eia_api
+Alabama,AL,2016,11.99,eia_api
+Alabama,AL,2017,12.55,eia_api
+Alabama,AL,2018,12.18,eia_api
+Alabama,AL,2019,12.53,eia_api
+Alabama,AL,2020,12.57,eia_api
+Alabama,AL,2021,12.96,eia_api
+Alabama,AL,2022,14.25,eia_api
+Alabama,AL,2023,14.63,eia_api
+Alabama,AL,2024,15.18,eia_api
+Alabama,AL,2025,16.09,eia_api
+Alaska,AK,2010,16.26,eia_api
+Alaska,AK,2011,17.62,eia_api
+Alaska,AK,2012,17.88,eia_api
+Alaska,AK,2013,18.12,eia_api
+Alaska,AK,2014,19.14,eia_api
+Alaska,AK,2015,19.83,eia_api
+Alaska,AK,2016,20.3,eia_browser_export_2026-10-11
+Alaska,AK,2017,21.27,eia_api
+Alaska,AK,2018,21.94,eia_api
+Alaska,AK,2019,22.92,eia_api
+Alaska,AK,2020,22.57,eia_api
+Alaska,AK,2021,22.55,eia_api
+Alaska,AK,2022,23.1,eia_api
+Alaska,AK,2023,23.9,eia_api
+Alaska,AK,2024,24.82,eia_api
+Alaska,AK,2025,26.11,eia_api
+Arizona,AZ,2010,10.97,eia_api
+Arizona,AZ,2011,11.08,eia_api
+Arizona,AZ,2012,11.29,eia_api
+Arizona,AZ,2013,11.71,eia_api
+Arizona,AZ,2014,11.9,eia_api
+Arizona,AZ,2015,12.13,eia_api
+Arizona,AZ,2016,12.15,eia_api
+Arizona,AZ,2017,12.44,eia_api
+Arizona,AZ,2018,12.77,eia_api
+Arizona,AZ,2019,12.43,eia_api
+Arizona,AZ,2020,12.27,eia_api
+Arizona,AZ,2021,12.54,eia_api
+Arizona,AZ,2022,13.02,eia_api
+Arizona,AZ,2023,14.02,eia_api
+Arizona,AZ,2024,14.91,eia_api
+Arizona,AZ,2025,15.26,eia_api
+Arkansas,AR,2010,8.86,eia_api
+Arkansas,AR,2011,9.02,eia_api
+Arkansas,AR,2012,9.3,eia_api
+Arkansas,AR,2013,9.59,eia_api
+Arkansas,AR,2014,9.51,eia_api
+Arkansas,AR,2015,9.82,eia_api
+Arkansas,AR,2016,9.92,eia_api
+Arkansas,AR,2017,10.28,eia_api
+Arkansas,AR,2018,9.81,eia_api
+Arkansas,AR,2019,9.8,eia_api
+Arkansas,AR,2020,10.41,eia_api
+Arkansas,AR,2021,11.27,eia_api
+Arkansas,AR,2022,12.05,eia_api
+Arkansas,AR,2023,12.25,eia_api
+Arkansas,AR,2024,12.32,eia_api
+Arkansas,AR,2025,12.87,eia_api
+California,CA,2010,14.75,eia_api
+California,CA,2011,14.78,eia_api
+California,CA,2012,15.34,eia_api
+California,CA,2013,16.23,eia_api
+California,CA,2014,16.25,eia_api
+California,CA,2015,16.99,eia_api
+California,CA,2016,17.39,eia_api
+California,CA,2017,18.31,eia_api
+California,CA,2018,18.84,eia_api
+California,CA,2019,19.15,eia_api
+California,CA,2020,20.45,eia_api
+California,CA,2021,22.82,eia_api
+California,CA,2022,25.84,eia_api
+California,CA,2023,29.51,eia_api
+California,CA,2024,31.97,eia_api
+California,CA,2025,31.35,eia_api
+Colorado,CO,2010,11.04,eia_api
+Colorado,CO,2011,11.27,eia_api
+Colorado,CO,2012,11.46,eia_api
+Colorado,CO,2013,11.93,eia_api
+Colorado,CO,2014,12.18,eia_api
+Colorado,CO,2015,12.12,eia_api
+Colorado,CO,2016,12.07,eia_api
+Colorado,CO,2017,12.17,eia_api
+Colorado,CO,2018,12.15,eia_api
+Colorado,CO,2019,12.18,eia_api
+Colorado,CO,2020,12.36,eia_api
+Colorado,CO,2021,13.07,eia_api
+Colorado,CO,2022,14.19,eia_api
+Colorado,CO,2023,14.3,eia_api
+Colorado,CO,2024,14.92,eia_api
+Colorado,CO,2025,15.69,eia_api
+Connecticut,CT,2010,19.25,eia_api
+Connecticut,CT,2011,18.11,eia_api
+Connecticut,CT,2012,17.34,eia_api
+Connecticut,CT,2013,17.55,eia_api
+Connecticut,CT,2014,19.75,eia_api
+Connecticut,CT,2015,20.94,eia_api
+Connecticut,CT,2016,20.01,eia_api
+Connecticut,CT,2017,20.29,eia_api
+Connecticut,CT,2018,21.2,eia_api
+Connecticut,CT,2019,21.87,eia_api
+Connecticut,CT,2020,22.71,eia_api
+Connecticut,CT,2021,21.91,eia_api
+Connecticut,CT,2022,24.61,eia_api
+Connecticut,CT,2023,29.88,eia_api
+Connecticut,CT,2024,28.75,eia_api
+Connecticut,CT,2025,29.31,eia_api
+Delaware,DE,2010,13.8,eia_api
+Delaware,DE,2011,13.7,eia_api
+Delaware,DE,2012,13.58,eia_api
+Delaware,DE,2013,12.95,eia_api
+Delaware,DE,2014,13.29,eia_api
+Delaware,DE,2015,13.42,eia_api
+Delaware,DE,2016,13.42,eia_api
+Delaware,DE,2017,13.35,eia_api
+Delaware,DE,2018,12.53,eia_api
+Delaware,DE,2019,12.55,eia_api
+Delaware,DE,2020,12.56,eia_api
+Delaware,DE,2021,12.52,eia_api
+Delaware,DE,2022,13.71,eia_api
+Delaware,DE,2023,15.73,eia_api
+Delaware,DE,2024,16.57,eia_api
+Delaware,DE,2025,17.15,eia_api
+Florida,FL,2010,11.44,eia_api
+Florida,FL,2011,11.51,eia_api
+Florida,FL,2012,11.42,eia_api
+Florida,FL,2013,11.27,eia_api
+Florida,FL,2014,11.89,eia_api
+Florida,FL,2015,11.58,eia_api
+Florida,FL,2016,10.98,eia_api
+Florida,FL,2017,11.61,eia_api
+Florida,FL,2018,11.54,eia_api
+Florida,FL,2019,11.7,eia_api
+Florida,FL,2020,11.27,eia_api
+Florida,FL,2021,11.9,eia_api
+Florida,FL,2022,13.9,eia_api
+Florida,FL,2023,15.21,eia_api
+Florida,FL,2024,14.14,eia_api
+Florida,FL,2025,15.21,eia_api
+Georgia,GA,2010,10.07,eia_api
+Georgia,GA,2011,11.05,eia_api
+Georgia,GA,2012,11.17,eia_api
+Georgia,GA,2013,11.46,eia_api
+Georgia,GA,2014,11.65,eia_api
+Georgia,GA,2015,11.54,eia_api
+Georgia,GA,2016,11.5,eia_api
+Georgia,GA,2017,11.9,eia_api
+Georgia,GA,2018,11.47,eia_api
+Georgia,GA,2019,11.76,eia_api
+Georgia,GA,2020,12.02,eia_api
+Georgia,GA,2021,12.51,eia_api
+Georgia,GA,2022,13.8,eia_api
+Georgia,GA,2023,13.69,eia_api
+Georgia,GA,2024,14.08,eia_api
+Georgia,GA,2025,14.74,eia_api
+Hawaii,HI,2010,28.1,eia_api
+Hawaii,HI,2011,34.68,eia_api
+Hawaii,HI,2012,37.34,eia_api
+Hawaii,HI,2013,36.98,eia_api
+Hawaii,HI,2014,37.04,eia_api
+Hawaii,HI,2015,29.6,eia_api
+Hawaii,HI,2016,27.47,eia_api
+Hawaii,HI,2017,29.5,eia_api
+Hawaii,HI,2018,32.47,eia_api
+Hawaii,HI,2019,32.06,eia_api
+Hawaii,HI,2020,30.28,eia_api
+Hawaii,HI,2021,33.49,eia_api
+Hawaii,HI,2022,43.03,eia_api
+Hawaii,HI,2023,42.39,eia_api
+Hawaii,HI,2024,42.86,eia_api
+Hawaii,HI,2025,40.4,eia_api
+Idaho,ID,2010,7.99,eia_api
+Idaho,ID,2011,7.87,eia_api
+Idaho,ID,2012,8.67,eia_api
+Idaho,ID,2013,9.32,eia_api
+Idaho,ID,2014,9.72,eia_api
+Idaho,ID,2015,9.93,eia_api
+Idaho,ID,2016,9.95,eia_api
+Idaho,ID,2017,10.04,eia_api
+Idaho,ID,2018,10.15,eia_api
+Idaho,ID,2019,9.89,eia_api
+Idaho,ID,2020,9.95,eia_api
+Idaho,ID,2021,10.16,eia_api
+Idaho,ID,2022,10.37,eia_api
+Idaho,ID,2023,11.05,eia_api
+Idaho,ID,2024,11.52,eia_api
+Idaho,ID,2025,11.83,eia_api
+Illinois,IL,2010,11.52,eia_api
+Illinois,IL,2011,11.78,eia_api
+Illinois,IL,2012,11.37,eia_api
+Illinois,IL,2013,10.63,eia_api
+Illinois,IL,2014,11.91,eia_api
+Illinois,IL,2015,12.5,eia_api
+Illinois,IL,2016,12.54,eia_api
+Illinois,IL,2017,12.95,eia_api
+Illinois,IL,2018,12.77,eia_api
+Illinois,IL,2019,13.03,eia_api
+Illinois,IL,2020,13.04,eia_api
+Illinois,IL,2021,13.18,eia_api
+Illinois,IL,2022,15.65,eia_api
+Illinois,IL,2023,15.71,eia_api
+Illinois,IL,2024,15.87,eia_api
+Illinois,IL,2025,17.67,eia_api
+Indiana,IN,2010,9.56,eia_api
+Indiana,IN,2011,10.06,eia_api
+Indiana,IN,2012,10.53,eia_api
+Indiana,IN,2013,10.99,eia_api
+Indiana,IN,2014,11.46,eia_api
+Indiana,IN,2015,11.57,eia_api
+Indiana,IN,2016,11.79,eia_api
+Indiana,IN,2017,12.29,eia_api
+Indiana,IN,2018,12.26,eia_api
+Indiana,IN,2019,12.58,eia_api
+Indiana,IN,2020,12.83,eia_api
+Indiana,IN,2021,13.37,eia_api
+Indiana,IN,2022,14.59,eia_api
+Indiana,IN,2023,14.94,eia_api
+Indiana,IN,2024,14.77,eia_api
+Indiana,IN,2025,15.96,eia_api
+Iowa,IA,2010,10.42,eia_api
+Iowa,IA,2011,10.46,eia_api
+Iowa,IA,2012,10.82,eia_api
+Iowa,IA,2013,11.04,eia_api
+Iowa,IA,2014,11.16,eia_api
+Iowa,IA,2015,11.63,eia_api
+Iowa,IA,2016,11.94,eia_api
+Iowa,IA,2017,12.34,eia_api
+Iowa,IA,2018,12.24,eia_api
+Iowa,IA,2019,12.46,eia_api
+Iowa,IA,2020,12.46,eia_api
+Iowa,IA,2021,12.73,eia_api
+Iowa,IA,2022,13.15,eia_api
+Iowa,IA,2023,13.31,eia_api
+Iowa,IA,2024,13.4,eia_api
+Iowa,IA,2025,13.62,eia_api
+Kansas,KS,2010,10.03,eia_api
+Kansas,KS,2011,10.65,eia_api
+Kansas,KS,2012,11.24,eia_api
+Kansas,KS,2013,11.64,eia_api
+Kansas,KS,2014,12.17,eia_api
+Kansas,KS,2015,12.34,eia_api
+Kansas,KS,2016,13.06,eia_api
+Kansas,KS,2017,13.31,eia_api
+Kansas,KS,2018,13.35,eia_api
+Kansas,KS,2019,12.71,eia_api
+Kansas,KS,2020,12.85,eia_api
+Kansas,KS,2021,12.98,eia_api
+Kansas,KS,2022,13.99,eia_api
+Kansas,KS,2023,13.38,eia_api
+Kansas,KS,2024,14.15,eia_api
+Kansas,KS,2025,14.44,eia_api
+Kentucky,KY,2010,8.57,eia_api
+Kentucky,KY,2011,9.2,eia_api
+Kentucky,KY,2012,9.43,eia_api
+Kentucky,KY,2013,9.79,eia_api
+Kentucky,KY,2014,10.16,eia_api
+Kentucky,KY,2015,10.24,eia_api
+Kentucky,KY,2016,10.49,eia_api
+Kentucky,KY,2017,10.85,eia_api
+Kentucky,KY,2018,10.6,eia_api
+Kentucky,KY,2019,10.8,eia_api
+Kentucky,KY,2020,10.87,eia_api
+Kentucky,KY,2021,11.5,eia_api
+Kentucky,KY,2022,12.91,eia_api
+Kentucky,KY,2023,12.65,eia_api
+Kentucky,KY,2024,12.79,eia_api
+Kentucky,KY,2025,13.13,eia_api
+Louisiana,LA,2010,8.98,eia_api
+Louisiana,LA,2011,8.96,eia_api
+Louisiana,LA,2012,8.37,eia_api
+Louisiana,LA,2013,9.43,eia_api
+Louisiana,LA,2014,9.57,eia_api
+Louisiana,LA,2015,9.33,eia_api
+Louisiana,LA,2016,9.34,eia_api
+Louisiana,LA,2017,9.74,eia_api
+Louisiana,LA,2018,9.59,eia_api
+Louisiana,LA,2019,9.8,eia_api
+Louisiana,LA,2020,9.67,eia_api
+Louisiana,LA,2021,11.02,eia_api
+Louisiana,LA,2022,12.93,eia_api
+Louisiana,LA,2023,11.55,eia_api
+Louisiana,LA,2024,11.73,eia_api
+Louisiana,LA,2025,12.52,eia_api
+Maine,ME,2010,15.72,eia_api
+Maine,ME,2011,15.38,eia_api
+Maine,ME,2012,14.66,eia_api
+Maine,ME,2013,14.35,eia_api
+Maine,ME,2014,15.27,eia_api
+Maine,ME,2015,15.61,eia_api
+Maine,ME,2016,15.83,eia_api
+Maine,ME,2017,15.97,eia_api
+Maine,ME,2018,16.84,eia_api
+Maine,ME,2019,17.89,eia_api
+Maine,ME,2020,16.81,eia_api
+Maine,ME,2021,17.02,eia_api
+Maine,ME,2022,22.44,eia_api
+Maine,ME,2023,27.42,eia_api
+Maine,ME,2024,24.29,eia_api
+Maine,ME,2025,27.69,eia_api
+Maryland,MD,2010,14.32,eia_api
+Maryland,MD,2011,13.31,eia_api
+Maryland,MD,2012,12.84,eia_api
+Maryland,MD,2013,13.25,eia_api
+Maryland,MD,2014,13.63,eia_api
+Maryland,MD,2015,13.82,eia_api
+Maryland,MD,2016,14.23,eia_api
+Maryland,MD,2017,13.96,eia_api
+Maryland,MD,2018,13.3,eia_api
+Maryland,MD,2019,13.12,eia_api
+Maryland,MD,2020,13.01,eia_api
+Maryland,MD,2021,13.12,eia_api
+Maryland,MD,2022,14.46,eia_api
+Maryland,MD,2023,16.6,eia_api
+Maryland,MD,2024,17.86,eia_api
+Maryland,MD,2025,19.53,eia_api
+Massachusetts,MA,2010,14.59,eia_api
+Massachusetts,MA,2011,14.67,eia_api
+Massachusetts,MA,2012,14.91,eia_api
+Massachusetts,MA,2013,15.83,eia_api
+Massachusetts,MA,2014,17.39,eia_api
+Massachusetts,MA,2015,19.83,eia_api
+Massachusetts,MA,2016,19.0,eia_api
+Massachusetts,MA,2017,20.06,eia_api
+Massachusetts,MA,2018,21.61,eia_api
+Massachusetts,MA,2019,21.92,eia_api
+Massachusetts,MA,2020,21.97,eia_api
+Massachusetts,MA,2021,22.89,eia_api
+Massachusetts,MA,2022,25.97,eia_api
+Massachusetts,MA,2023,29.61,eia_api
+Massachusetts,MA,2024,29.35,eia_api
+Massachusetts,MA,2025,30.41,eia_api
+Michigan,MI,2010,12.46,eia_api
+Michigan,MI,2011,13.27,eia_api
+Michigan,MI,2012,14.13,eia_api
+Michigan,MI,2013,14.59,eia_api
+Michigan,MI,2014,14.46,eia_api
+Michigan,MI,2015,14.42,eia_api
+Michigan,MI,2016,15.22,eia_api
+Michigan,MI,2017,15.4,eia_api
+Michigan,MI,2018,15.45,eia_api
+Michigan,MI,2019,15.74,eia_api
+Michigan,MI,2020,16.26,eia_api
+Michigan,MI,2021,17.54,eia_api
+Michigan,MI,2022,17.86,eia_api
+Michigan,MI,2023,18.84,eia_api
+Michigan,MI,2024,19.3,eia_api
+Michigan,MI,2025,20.03,eia_api
+Minnesota,MN,2010,10.59,eia_api
+Minnesota,MN,2011,10.96,eia_api
+Minnesota,MN,2012,11.35,eia_api
+Minnesota,MN,2013,11.81,eia_api
+Minnesota,MN,2014,12.01,eia_api
+Minnesota,MN,2015,12.12,eia_api
+Minnesota,MN,2016,12.67,eia_api
+Minnesota,MN,2017,13.04,eia_api
+Minnesota,MN,2018,13.14,eia_api
+Minnesota,MN,2019,13.04,eia_api
+Minnesota,MN,2020,13.17,eia_api
+Minnesota,MN,2021,13.5,eia_api
+Minnesota,MN,2022,14.25,eia_api
+Minnesota,MN,2023,14.73,eia_api
+Minnesota,MN,2024,15.45,eia_api
+Minnesota,MN,2025,15.83,eia_api
+Mississippi,MS,2010,9.87,eia_api
+Mississippi,MS,2011,10.17,eia_api
+Mississippi,MS,2012,10.26,eia_api
+Mississippi,MS,2013,10.78,eia_api
+Mississippi,MS,2014,11.32,eia_api
+Mississippi,MS,2015,11.27,eia_api
+Mississippi,MS,2016,10.47,eia_api
+Mississippi,MS,2017,11.08,eia_api
+Mississippi,MS,2018,11.12,eia_api
+Mississippi,MS,2019,11.27,eia_api
+Mississippi,MS,2020,11.17,eia_api
+Mississippi,MS,2021,11.56,eia_api
+Mississippi,MS,2022,12.41,eia_api
+Mississippi,MS,2023,13.23,eia_api
+Mississippi,MS,2024,13.39,eia_api
+Mississippi,MS,2025,14.03,eia_api
+Missouri,MO,2010,9.08,eia_api
+Missouri,MO,2011,9.75,eia_api
+Missouri,MO,2012,10.17,eia_api
+Missouri,MO,2013,10.6,eia_api
+Missouri,MO,2014,10.64,eia_api
+Missouri,MO,2015,11.21,eia_api
+Missouri,MO,2016,11.21,eia_api
+Missouri,MO,2017,11.63,eia_api
+Missouri,MO,2018,11.34,eia_api
+Missouri,MO,2019,11.14,eia_api
+Missouri,MO,2020,11.22,eia_api
+Missouri,MO,2021,11.41,eia_api
+Missouri,MO,2022,11.74,eia_api
+Missouri,MO,2023,12.58,eia_api
+Missouri,MO,2024,12.91,eia_api
+Missouri,MO,2025,13.3,eia_api
+Montana,MT,2010,9.16,eia_api
+Montana,MT,2011,9.75,eia_api
+Montana,MT,2012,10.08,eia_api
+Montana,MT,2013,10.33,eia_api
+Montana,MT,2014,10.18,eia_api
+Montana,MT,2015,10.88,eia_api
+Montana,MT,2016,10.94,eia_api
+Montana,MT,2017,10.95,eia_api
+Montana,MT,2018,10.96,eia_api
+Montana,MT,2019,11.13,eia_api
+Montana,MT,2020,11.24,eia_api
+Montana,MT,2021,11.22,eia_api
+Montana,MT,2022,11.33,eia_api
+Montana,MT,2023,12.54,eia_api
+Montana,MT,2024,12.66,eia_api
+Montana,MT,2025,12.99,eia_api
+Nebraska,NE,2010,8.94,eia_api
+Nebraska,NE,2011,9.32,eia_api
+Nebraska,NE,2012,10.04,eia_api
+Nebraska,NE,2013,10.31,eia_api
+Nebraska,NE,2014,10.4,eia_api
+Nebraska,NE,2015,10.6,eia_api
+Nebraska,NE,2016,10.84,eia_api
+Nebraska,NE,2017,10.97,eia_api
+Nebraska,NE,2018,10.7,eia_api
+Nebraska,NE,2019,10.77,eia_api
+Nebraska,NE,2020,10.8,eia_api
+Nebraska,NE,2021,10.75,eia_api
+Nebraska,NE,2022,10.79,eia_api
+Nebraska,NE,2023,11.2,eia_api
+Nebraska,NE,2024,11.53,eia_api
+Nebraska,NE,2025,12.05,eia_api
+Nevada,NV,2010,12.36,eia_api
+Nevada,NV,2011,11.61,eia_api
+Nevada,NV,2012,11.83,eia_api
+Nevada,NV,2013,11.89,eia_api
+Nevada,NV,2014,12.93,eia_api
+Nevada,NV,2015,12.76,eia_api
+Nevada,NV,2016,11.41,eia_api
+Nevada,NV,2017,11.99,eia_api
+Nevada,NV,2018,11.85,eia_api
+Nevada,NV,2019,12.0,eia_api
+Nevada,NV,2020,11.34,eia_api
+Nevada,NV,2021,11.49,eia_api
+Nevada,NV,2022,13.78,eia_api
+Nevada,NV,2023,16.67,eia_api
+Nevada,NV,2024,15.0,eia_api
+Nevada,NV,2025,13.26,eia_api
+New Hampshire,NH,2010,16.32,eia_api
+New Hampshire,NH,2011,16.52,eia_api
+New Hampshire,NH,2012,16.07,eia_api
+New Hampshire,NH,2013,16.33,eia_api
+New Hampshire,NH,2014,17.53,eia_api
+New Hampshire,NH,2015,18.5,eia_api
+New Hampshire,NH,2016,18.38,eia_api
+New Hampshire,NH,2017,19.2,eia_api
+New Hampshire,NH,2018,19.69,eia_api
+New Hampshire,NH,2019,20.05,eia_api
+New Hampshire,NH,2020,19.04,eia_api
+New Hampshire,NH,2021,19.85,eia_api
+New Hampshire,NH,2022,25.46,eia_api
+New Hampshire,NH,2023,28.15,eia_api
+New Hampshire,NH,2024,23.4,eia_api
+New Hampshire,NH,2025,24.53,eia_api
+New Jersey,NJ,2010,16.57,eia_api
+New Jersey,NJ,2011,16.23,eia_api
+New Jersey,NJ,2012,15.78,eia_api
+New Jersey,NJ,2013,15.73,eia_api
+New Jersey,NJ,2014,15.78,eia_api
+New Jersey,NJ,2015,15.81,eia_api
+New Jersey,NJ,2016,15.72,eia_api
+New Jersey,NJ,2017,15.65,eia_api
+New Jersey,NJ,2018,15.41,eia_api
+New Jersey,NJ,2019,15.85,eia_api
+New Jersey,NJ,2020,16.03,eia_api
+New Jersey,NJ,2021,16.35,eia_api
+New Jersey,NJ,2022,16.74,eia_api
+New Jersey,NJ,2023,17.7,eia_api
+New Jersey,NJ,2024,19.34,eia_api
+New Jersey,NJ,2025,22.48,eia_api
+New Mexico,NM,2010,10.52,eia_api
+New Mexico,NM,2011,11.0,eia_api
+New Mexico,NM,2012,11.37,eia_api
+New Mexico,NM,2013,11.68,eia_api
+New Mexico,NM,2014,12.28,eia_api
+New Mexico,NM,2015,12.47,eia_api
+New Mexico,NM,2016,12.03,eia_api
+New Mexico,NM,2017,12.88,eia_api
+New Mexico,NM,2018,12.68,eia_api
+New Mexico,NM,2019,12.51,eia_api
+New Mexico,NM,2020,12.94,eia_api
+New Mexico,NM,2021,13.52,eia_api
+New Mexico,NM,2022,13.84,eia_api
+New Mexico,NM,2023,13.85,eia_api
+New Mexico,NM,2024,14.2,eia_api
+New Mexico,NM,2025,14.85,eia_api
+New York,NY,2010,18.74,eia_api
+New York,NY,2011,18.26,eia_api
+New York,NY,2012,17.62,eia_api
+New York,NY,2013,18.79,eia_api
+New York,NY,2014,20.07,eia_api
+New York,NY,2015,18.54,eia_api
+New York,NY,2016,17.58,eia_api
+New York,NY,2017,18.03,eia_api
+New York,NY,2018,18.52,eia_api
+New York,NY,2019,17.94,eia_api
+New York,NY,2020,18.36,eia_api
+New York,NY,2021,19.48,eia_api
+New York,NY,2022,22.08,eia_api
+New York,NY,2023,22.24,eia_api
+New York,NY,2024,24.43,eia_api
+New York,NY,2025,26.39,eia_api
+North Carolina,NC,2010,10.12,eia_api
+North Carolina,NC,2011,10.26,eia_api
+North Carolina,NC,2012,10.91,eia_api
+North Carolina,NC,2013,10.97,eia_api
+North Carolina,NC,2014,11.1,eia_api
+North Carolina,NC,2015,11.28,eia_api
+North Carolina,NC,2016,11.03,eia_api
+North Carolina,NC,2017,10.94,eia_api
+North Carolina,NC,2018,11.09,eia_api
+North Carolina,NC,2019,11.42,eia_api
+North Carolina,NC,2020,11.38,eia_api
+North Carolina,NC,2021,11.32,eia_api
+North Carolina,NC,2022,11.62,eia_api
+North Carolina,NC,2023,12.93,eia_api
+North Carolina,NC,2024,14.13,eia_api
+North Carolina,NC,2025,14.0,eia_api
+North Dakota,ND,2010,8.13,eia_api
+North Dakota,ND,2011,8.58,eia_api
+North Dakota,ND,2012,9.06,eia_api
+North Dakota,ND,2013,9.12,eia_api
+North Dakota,ND,2014,9.15,eia_api
+North Dakota,ND,2015,9.62,eia_api
+North Dakota,ND,2016,10.16,eia_api
+North Dakota,ND,2017,10.29,eia_api
+North Dakota,ND,2018,10.25,eia_api
+North Dakota,ND,2019,10.3,eia_api
+North Dakota,ND,2020,10.44,eia_api
+North Dakota,ND,2021,10.85,eia_api
+North Dakota,ND,2022,10.92,eia_api
+North Dakota,ND,2023,11.01,eia_api
+North Dakota,ND,2024,11.51,eia_api
+North Dakota,ND,2025,11.82,eia_api
+Ohio,OH,2010,11.31,eia_api
+Ohio,OH,2011,11.42,eia_api
+Ohio,OH,2012,11.76,eia_api
+Ohio,OH,2013,12.01,eia_api
+Ohio,OH,2014,12.5,eia_api
+Ohio,OH,2015,12.8,eia_api
+Ohio,OH,2016,12.47,eia_api
+Ohio,OH,2017,12.63,eia_api
+Ohio,OH,2018,12.56,eia_api
+Ohio,OH,2019,12.38,eia_api
+Ohio,OH,2020,12.29,eia_api
+Ohio,OH,2021,12.77,eia_api
+Ohio,OH,2022,13.85,eia_api
+Ohio,OH,2023,15.38,eia_api
+Ohio,OH,2024,15.99,eia_api
+Ohio,OH,2025,16.9,eia_api
+Oklahoma,OK,2010,9.14,eia_api
+Oklahoma,OK,2011,9.47,eia_api
+Oklahoma,OK,2012,9.51,eia_api
+Oklahoma,OK,2013,9.67,eia_api
+Oklahoma,OK,2014,10.03,eia_api
+Oklahoma,OK,2015,10.14,eia_api
+Oklahoma,OK,2016,10.2,eia_api
+Oklahoma,OK,2017,10.61,eia_api
+Oklahoma,OK,2018,10.3,eia_api
+Oklahoma,OK,2019,10.21,eia_api
+Oklahoma,OK,2020,10.12,eia_api
+Oklahoma,OK,2021,11.0,eia_api
+Oklahoma,OK,2022,12.44,eia_api
+Oklahoma,OK,2023,12.08,eia_api
+Oklahoma,OK,2024,12.24,eia_api
+Oklahoma,OK,2025,13.21,eia_api
+Oregon,OR,2010,8.87,eia_api
+Oregon,OR,2011,9.54,eia_api
+Oregon,OR,2012,9.8,eia_api
+Oregon,OR,2013,9.9,eia_api
+Oregon,OR,2014,10.47,eia_api
+Oregon,OR,2015,10.66,eia_api
+Oregon,OR,2016,10.66,eia_api
+Oregon,OR,2017,10.66,eia_api
+Oregon,OR,2018,10.98,eia_api
+Oregon,OR,2019,11.01,eia_api
+Oregon,OR,2020,11.17,eia_api
+Oregon,OR,2021,11.37,eia_api
+Oregon,OR,2022,11.42,eia_api
+Oregon,OR,2023,12.73,eia_api
+Oregon,OR,2024,14.7,eia_api
+Oregon,OR,2025,15.46,eia_api
+Pennsylvania,PA,2010,12.7,eia_api
+Pennsylvania,PA,2011,13.26,eia_api
+Pennsylvania,PA,2012,12.75,eia_api
+Pennsylvania,PA,2013,12.79,eia_api
+Pennsylvania,PA,2014,13.32,eia_api
+Pennsylvania,PA,2015,13.64,eia_api
+Pennsylvania,PA,2016,13.86,eia_api
+Pennsylvania,PA,2017,14.23,eia_api
+Pennsylvania,PA,2018,13.89,eia_api
+Pennsylvania,PA,2019,13.8,eia_api
+Pennsylvania,PA,2020,13.58,eia_api
+Pennsylvania,PA,2021,13.76,eia_api
+Pennsylvania,PA,2022,15.94,eia_api
+Pennsylvania,PA,2023,18.1,eia_api
+Pennsylvania,PA,2024,17.77,eia_api
+Pennsylvania,PA,2025,19.29,eia_api
+Rhode Island,RI,2010,15.92,eia_api
+Rhode Island,RI,2011,14.33,eia_api
+Rhode Island,RI,2012,14.4,eia_api
+Rhode Island,RI,2013,15.2,eia_api
+Rhode Island,RI,2014,17.17,eia_api
+Rhode Island,RI,2015,19.29,eia_api
+Rhode Island,RI,2016,18.62,eia_api
+Rhode Island,RI,2017,18.32,eia_api
+Rhode Island,RI,2018,20.55,eia_api
+Rhode Island,RI,2019,21.73,eia_api
+Rhode Island,RI,2020,22.01,eia_api
+Rhode Island,RI,2021,22.3,eia_api
+Rhode Island,RI,2022,23.21,eia_api
+Rhode Island,RI,2023,27.02,eia_api
+Rhode Island,RI,2024,28.65,eia_api
+Rhode Island,RI,2025,29.48,eia_api
+South Carolina,SC,2010,10.5,eia_api
+South Carolina,SC,2011,11.05,eia_api
+South Carolina,SC,2012,11.77,eia_api
+South Carolina,SC,2013,11.99,eia_api
+South Carolina,SC,2014,12.45,eia_api
+South Carolina,SC,2015,12.57,eia_api
+South Carolina,SC,2016,12.65,eia_api
+South Carolina,SC,2017,13.02,eia_api
+South Carolina,SC,2018,12.44,eia_api
+South Carolina,SC,2019,12.99,eia_api
+South Carolina,SC,2020,12.78,eia_api
+South Carolina,SC,2021,12.86,eia_api
+South Carolina,SC,2022,13.59,eia_api
+South Carolina,SC,2023,13.68,eia_api
+South Carolina,SC,2024,14.23,eia_api
+South Carolina,SC,2025,15.12,eia_api
+South Dakota,SD,2010,8.97,eia_api
+South Dakota,SD,2011,9.35,eia_api
+South Dakota,SD,2012,10.07,eia_api
+South Dakota,SD,2013,10.26,eia_api
+South Dakota,SD,2014,10.47,eia_api
+South Dakota,SD,2015,11.08,eia_api
+South Dakota,SD,2016,11.47,eia_api
+South Dakota,SD,2017,11.77,eia_api
+South Dakota,SD,2018,11.59,eia_api
+South Dakota,SD,2019,11.55,eia_api
+South Dakota,SD,2020,11.75,eia_api
+South Dakota,SD,2021,12.22,eia_api
+South Dakota,SD,2022,12.09,eia_api
+South Dakota,SD,2023,12.32,eia_api
+South Dakota,SD,2024,12.86,eia_api
+South Dakota,SD,2025,13.32,eia_api
+Tennessee,TN,2010,9.23,eia_api
+Tennessee,TN,2011,9.98,eia_api
+Tennessee,TN,2012,10.1,eia_api
+Tennessee,TN,2013,9.98,eia_api
+Tennessee,TN,2014,10.32,eia_api
+Tennessee,TN,2015,10.3,eia_api
+Tennessee,TN,2016,10.41,eia_api
+Tennessee,TN,2017,10.72,eia_api
+Tennessee,TN,2018,10.71,eia_api
+Tennessee,TN,2019,10.87,eia_api
+Tennessee,TN,2020,10.76,eia_api
+Tennessee,TN,2021,11.07,eia_api
+Tennessee,TN,2022,12.25,eia_api
+Tennessee,TN,2023,12.19,eia_api
+Tennessee,TN,2024,12.42,eia_api
+Tennessee,TN,2025,13.22,eia_api
+Texas,TX,2010,11.6,eia_api
+Texas,TX,2011,11.08,eia_api
+Texas,TX,2012,10.98,eia_api
+Texas,TX,2013,11.35,eia_api
+Texas,TX,2014,11.86,eia_api
+Texas,TX,2015,11.56,eia_api
+Texas,TX,2016,10.99,eia_api
+Texas,TX,2017,11.01,eia_api
+Texas,TX,2018,11.2,eia_api
+Texas,TX,2019,11.76,eia_api
+Texas,TX,2020,11.71,eia_api
+Texas,TX,2021,12.11,eia_api
+Texas,TX,2022,13.76,eia_api
+Texas,TX,2023,14.46,eia_api
+Texas,TX,2024,14.94,eia_api
+Texas,TX,2025,15.4,eia_api
+Utah,UT,2010,8.71,eia_api
+Utah,UT,2011,8.96,eia_api
+Utah,UT,2012,9.93,eia_api
+Utah,UT,2013,10.37,eia_api
+Utah,UT,2014,10.65,eia_api
+Utah,UT,2015,10.88,eia_api
+Utah,UT,2016,11.02,eia_api
+Utah,UT,2017,10.95,eia_api
+Utah,UT,2018,10.41,eia_api
+Utah,UT,2019,10.4,eia_api
+Utah,UT,2020,10.44,eia_api
+Utah,UT,2021,10.43,eia_api
+Utah,UT,2022,10.84,eia_api
+Utah,UT,2023,11.2,eia_api
+Utah,UT,2024,12.22,eia_api
+Utah,UT,2025,13.02,eia_api
+Vermont,VT,2010,15.57,eia_api
+Vermont,VT,2011,16.26,eia_api
+Vermont,VT,2012,17.01,eia_api
+Vermont,VT,2013,17.14,eia_api
+Vermont,VT,2014,17.47,eia_api
+Vermont,VT,2015,17.09,eia_api
+Vermont,VT,2016,17.37,eia_api
+Vermont,VT,2017,17.68,eia_api
+Vermont,VT,2018,18.02,eia_api
+Vermont,VT,2019,17.71,eia_api
+Vermont,VT,2020,19.54,eia_api
+Vermont,VT,2021,19.26,eia_api
+Vermont,VT,2022,19.93,eia_api
+Vermont,VT,2023,20.82,eia_api
+Vermont,VT,2024,21.9,eia_api
+Vermont,VT,2025,22.79,eia_api
+Virginia,VA,2010,10.45,eia_api
+Virginia,VA,2011,10.64,eia_api
+Virginia,VA,2012,11.08,eia_api
+Virginia,VA,2013,10.84,eia_api
+Virginia,VA,2014,11.1,eia_api
+Virginia,VA,2015,11.37,eia_api
+Virginia,VA,2016,11.36,eia_api
+Virginia,VA,2017,11.55,eia_api
+Virginia,VA,2018,11.73,eia_api
+Virginia,VA,2019,12.07,eia_api
+Virginia,VA,2020,12.03,eia_api
+Virginia,VA,2021,11.96,eia_api
+Virginia,VA,2022,13.34,eia_api
+Virginia,VA,2023,14.26,eia_api
+Virginia,VA,2024,14.41,eia_api
+Virginia,VA,2025,15.28,eia_api
+Washington,WA,2010,8.04,eia_api
+Washington,WA,2011,8.28,eia_api
+Washington,WA,2012,8.53,eia_api
+Washington,WA,2013,8.7,eia_api
+Washington,WA,2014,8.67,eia_api
+Washington,WA,2015,9.09,eia_api
+Washington,WA,2016,9.48,eia_api
+Washington,WA,2017,9.66,eia_api
+Washington,WA,2018,9.75,eia_api
+Washington,WA,2019,9.71,eia_api
+Washington,WA,2020,9.87,eia_api
+Washington,WA,2021,10.11,eia_api
+Washington,WA,2022,10.26,eia_api
+Washington,WA,2023,10.98,eia_api
+Washington,WA,2024,11.9,eia_api
+Washington,WA,2025,13.17,eia_api
+West Virginia,WV,2010,8.79,eia_api
+West Virginia,WV,2011,9.39,eia_api
+West Virginia,WV,2012,9.85,eia_api
+West Virginia,WV,2013,9.52,eia_api
+West Virginia,WV,2014,9.34,eia_api
+West Virginia,WV,2015,10.08,eia_api
+West Virginia,WV,2016,11.44,eia_api
+West Virginia,WV,2017,11.63,eia_api
+West Virginia,WV,2018,11.18,eia_api
+West Virginia,WV,2019,11.25,eia_api
+West Virginia,WV,2020,11.8,eia_api
+West Virginia,WV,2021,12.15,eia_api
+West Virginia,WV,2022,13.23,eia_api
+West Virginia,WV,2023,14.05,eia_api
+West Virginia,WV,2024,15.07,eia_api
+West Virginia,WV,2025,15.39,eia_api
+Wisconsin,WI,2010,12.65,eia_api
+Wisconsin,WI,2011,13.02,eia_api
+Wisconsin,WI,2012,13.19,eia_api
+Wisconsin,WI,2013,13.55,eia_api
+Wisconsin,WI,2014,13.67,eia_api
+Wisconsin,WI,2015,14.11,eia_api
+Wisconsin,WI,2016,14.07,eia_api
+Wisconsin,WI,2017,14.35,eia_api
+Wisconsin,WI,2018,14.02,eia_api
+Wisconsin,WI,2019,14.18,eia_api
+Wisconsin,WI,2020,14.32,eia_api
+Wisconsin,WI,2021,14.52,eia_api
+Wisconsin,WI,2022,15.62,eia_api
+Wisconsin,WI,2023,16.88,eia_api
+Wisconsin,WI,2024,17.18,eia_api
+Wisconsin,WI,2025,18.08,eia_api
+Wyoming,WY,2010,8.77,eia_api
+Wyoming,WY,2011,9.11,eia_api
+Wyoming,WY,2012,9.85,eia_api
+Wyoming,WY,2013,10.16,eia_api
+Wyoming,WY,2014,10.5,eia_api
+Wyoming,WY,2015,10.97,eia_api
+Wyoming,WY,2016,11.13,eia_api
+Wyoming,WY,2017,11.37,eia_api
+Wyoming,WY,2018,11.29,eia_api
+Wyoming,WY,2019,11.18,eia_api
+Wyoming,WY,2020,11.11,eia_api
+Wyoming,WY,2021,11.17,eia_api
+Wyoming,WY,2022,11.09,eia_api
+Wyoming,WY,2023,11.46,eia_api
+Wyoming,WY,2024,12.47,eia_api
+Wyoming,WY,2025,13.37,eia_api
