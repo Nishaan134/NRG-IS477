@@ -55,7 +55,7 @@ def main():
 
     columns = [
         "state", "state_abbr", "year",
-        "price_cents_kwh", "real_price_cents_kwh", "dollar_base_year",
+        "price_cents_kwh", "price_source", "real_price_cents_kwh", "dollar_base_year",
         "real_median_income",
         "total_units", "total_units_moe", "units_electric_heat", "units_electric_heat_moe",
         "share_electric_heat", "share_electric_heat_moe", "estimate_type",

@@ -92,6 +92,10 @@ def main():
         out = m[(m[col] < lo) | (m[col] > hi)]
         r.check(f"{col} within plausible range [{lo}, {hi}]", out.empty,
                 f"{len(out)} out of range" if not out.empty else f"observed {m[col].min()}-{m[col].max()}")
+    filled = m[m["price_source"] != "eia_api"]
+    r.p(f"- INFO: {len(filled)} price value(s) filled from the archived EIA browser export because the API "
+        f"returned none: {', '.join(f'{s} {y} ({p})' for s, y, p in filled[['state', 'year', 'price_cents_kwh']].itertuples(index=False)) or 'none'}. "
+        "`clean_eia.py` verifies that the export matches the API for every state-year both contain.")
     r.check("units_electric_heat <= total_units", (m["units_electric_heat"] <= m["total_units"]).all())
     recomputed = m["units_electric_heat"] / m["total_units"]
     r.check("share_electric_heat equals units_electric_heat / total_units",

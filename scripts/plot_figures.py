@@ -31,7 +31,6 @@ def main():
     plt.rcParams.update({"figure.dpi": 130, "axes.spines.top": False, "axes.spines.right": False})
     first, last = int(df["year"].min()), int(df["year"].max())
 
-    # RQ1: each variable over time, mean with min-max band across states
     fig, axes = plt.subplots(1, 3, figsize=(13, 3.8))
     for ax, (col, label) in zip(axes, PANELS):
         g = df.groupby("year")[col]
@@ -41,7 +40,6 @@ def main():
     fig.suptitle(f"Mean across 50 states (line) and min-max range (band), {first}-{last}")
     fig.tight_layout(); fig.savefig(FIG / "rq1_trends.png"); plt.close(fig)
 
-    # RQ2: cross-section in the latest year
     cs = df[df["year"] == last]
     fig, axes = plt.subplots(1, 2, figsize=(10, 4.2))
     for ax, (col, label) in zip(axes, PANELS[:2]):
@@ -51,7 +49,6 @@ def main():
     fig.suptitle(f"Electric-heat share vs price and income across states, {last}")
     fig.tight_layout(); fig.savefig(FIG / "rq2_cross_section.png"); plt.close(fig)
 
-    # RQ2: how the cross-state correlation moves year to year
     fig, ax = plt.subplots(figsize=(7, 4))
     for col, label in PANELS[:2]:
         ax.plot(sorted(df["year"].unique()),
@@ -63,7 +60,6 @@ def main():
     ax.legend(frameon=False)
     fig.tight_layout(); fig.savefig(FIG / "rq2_correlation_by_year.png"); plt.close(fig)
 
-    # RQ3: change in each state from first to last year
     a, b = df[df["year"] == first].set_index("state"), df[df["year"] == last].set_index("state")
     d_share = b["share_pct"] - a["share_pct"]
     fig, axes = plt.subplots(1, 2, figsize=(10, 4.2))

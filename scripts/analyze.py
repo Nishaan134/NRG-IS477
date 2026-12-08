@@ -27,17 +27,17 @@ def load():
     names = {find_col(raw, "state"): "state", find_col(raw, "year"): "year",
              price: "price", find_col(raw, "income"): "income", share: "share_raw"}
     try:
-        names[find_col(raw, "moe")] = "share_moe_raw"
+        names[find_col(raw, "share", "moe")] = "share_moe_raw"
     except KeyError:
         pass
-    try:  # nominal price, if present, for a sensitivity check
-        names[find_col(raw, "price", exclude=("real", "index", "cpi"))] = "price_nominal"
+    try: 
+        names[find_col(raw, "price", exclude=("real", "index", "cpi", "source"))] = "price_nominal"
     except KeyError:
         pass
     if "estimate_type" in raw.columns:
         names["estimate_type"] = "estimate_type"
     df = raw.rename(columns=names)
-    scale = 100 if df["share_raw"].max() <= 1.0001 else 1  # work in percent of occupied homes
+    scale = 100 if df["share_raw"].max() <= 1.0001 else 1 
     df["share_pct"] = df["share_raw"] * scale
     if "share_moe_raw" in df.columns:
         df["share_moe_pct"] = df["share_moe_raw"] * scale
@@ -87,7 +87,6 @@ def main():
              "Share is the percent of occupied housing units heated by electricity. "
              "All results are associations, not causal effects.", ""]
 
-    # ---- RQ1: variation across states and over time ------------------------------------------
     yearly = df.groupby("year").agg(
         price_mean=("price", "mean"), price_min=("price", "min"), price_max=("price", "max"),
         income_mean=("income", "mean"), income_min=("income", "min"), income_max=("income", "max"),
@@ -115,7 +114,7 @@ def main():
               f"{yearly.loc[first, 'share_mean']:.1f}% to {yearly.loc[last, 'share_mean']:.1f}%.",
               "", md_table(spread.reset_index().rename(columns={"index": "variable"})), ""]
 
-    # ---- RQ2: within-year relationships ---------------------------------------------------------
+    
     rows = []
     for y, g in df.groupby("year"):
         r = smf.ols("share_pct ~ log_price + log_income", data=g).fit(cov_type="HC1")
@@ -134,7 +133,6 @@ def main():
               f"{int((xs['p_log_price'] < 0.05).sum())} of {len(xs)}; income: "
               f"{int((xs['p_log_income'] < 0.05).sum())} of {len(xs)}.", ""]
 
-    # ---- RQ3: changes over time and sensitivity ---------------------------------------------------
     models = []
     models += fit("share_pct ~ log_price + log_income", df, "pooled", "all years")
     models += fit("share_pct ~ log_price + log_income + C(year)", df, "year fixed effects", "all years")

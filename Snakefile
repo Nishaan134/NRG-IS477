@@ -1,12 +1,14 @@
 # End-to-end workflow: acquisition -> integrity check -> pre-integration quality ->
 # cleaning -> integration -> post-integration quality -> analysis.
 #
-# Run everything:          snakemake --cores 1
-# Re-download raw data:    snakemake --cores 1 --forcerun acquire_eia acquire_fred acquire_acs acquire_cpi
-#                          (acquire_eia needs the EIA_API_KEY environment variable)
+# Reproduce all results from the committed raw data (no API keys needed):
+#     snakemake --cores 1 --forceall
 #
-# Acquisition rules have no inputs, so committed raw files are reused on a fresh clone and the
-# workflow runs without an API key unless a re-download is forced.
+# Re-download the raw data first (needs EIA_API_KEY and CENSUS_API_KEY):
+#     snakemake --cores 1 --config acquire=1 --forcerun acquire_eia acquire_fred acquire_acs acquire_cpi
+#
+# The acquisition rules only exist when `acquire=1` is set. Otherwise the committed files in data/raw/
+# are treated as source inputs, so no command (including --forceall) can delete or overwrite them.
 
 RAW = {
     "eia": "data/raw/eia_residential_price.csv",
@@ -14,7 +16,15 @@ RAW = {
     "acs": "data/raw/acs_b25040.csv",
     "cpi": "data/raw/cpi.csv",
 }
+LEGACY_EIA = "data/raw/legacy/EIA_Average_retail_price_of_electricity.csv"
 CHECKSUM_REPORT = "results/quality/checksum_report.txt"
+ANALYSIS = expand("results/analysis/{f}", f=[
+    "summary.md", "rq1_yearly_summary.csv", "rq1_state_summary.csv", "rq1_between_vs_within_sd.csv",
+    "rq2_cross_section_by_year.csv", "rq3_models.csv", "share_relative_moe_by_state.csv",
+])
+FIGURES = expand("results/figures/{f}.png", f=[
+    "rq1_trends", "rq2_cross_section", "rq2_correlation_by_year", "rq3_changes",
+])
 
 
 rule all:
@@ -22,27 +32,27 @@ rule all:
         CHECKSUM_REPORT,
         "results/quality/pre_integration.md",
         "results/quality/post_integration.md",
-        "results/tables/descriptive_stats.csv",
-        "results/tables/correlations.csv",
-        "results/figures",
+        ANALYSIS,
+        FIGURES,
 
 
 # ---------------------------------------------------------------- acquisition (Noah Eischen)
-rule acquire_eia:
-    output: RAW["eia"]
-    shell: "python scripts/acquire_eia.py"
+if config.get("acquire", False):
+    rule acquire_eia:
+        output: RAW["eia"]
+        shell: "python scripts/acquire_eia.py"
 
-rule acquire_fred:
-    output: RAW["fred"]
-    shell: "python scripts/acquire_fred.py"
+    rule acquire_fred:
+        output: RAW["fred"]
+        shell: "python scripts/acquire_fred.py"
 
-rule acquire_acs:
-    output: RAW["acs"]
-    shell: "python scripts/acquire_acs.py"
+    rule acquire_acs:
+        output: RAW["acs"]
+        shell: "python scripts/acquire_acs.py"
 
-rule acquire_cpi:
-    output: RAW["cpi"]
-    shell: "python scripts/acquire_cpi.py"
+    rule acquire_cpi:
+        output: RAW["cpi"]
+        shell: "python scripts/acquire_cpi.py"
 
 rule verify_checksums:
     input:
@@ -65,7 +75,7 @@ rule profile_raw:
 rule clean:
     wildcard_constraints: source="eia|fred|acs|cpi"
     input:
-        raw=lambda wc: RAW[wc.source],
+        raw=lambda wc: [RAW[wc.source]] + ([LEGACY_EIA] if wc.source == "eia" else []),
         verified=CHECKSUM_REPORT,
         script="scripts/clean_{source}.py",
         lookup="scripts/state_codes.py",
@@ -98,9 +108,7 @@ rule analyze:
         merged="data/processed/merged_state_year.csv",
         quality_ok="results/quality/post_integration.md",
         script="scripts/analyze.py",
-    output:
-        "results/tables/descriptive_stats.csv",
-        "results/tables/correlations.csv",
+    output: ANALYSIS
     shell: "python scripts/analyze.py"
 
 rule plot_figures:
@@ -108,5 +116,6 @@ rule plot_figures:
         merged="data/processed/merged_state_year.csv",
         quality_ok="results/quality/post_integration.md",
         script="scripts/plot_figures.py",
-    output: directory("results/figures")
+        helpers="scripts/analyze.py",
+    output: FIGURES
     shell: "python scripts/plot_figures.py"
