@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Electricity Prices, Household Income, and Residential Electric Heating in U.S. States, 2010-2024",
+  "alternateName": "NRG-IS477 integrated state-year table",
+  "description": "State-year panel for the 50 U.S. states, 2010-2024, linking EIA average residential electricity prices (nominal and deflated to 2025 C-CPI-U dollars), Census real median household income (via FRED), and the American Community Survey share of occupied housing units heated by electricity (table B25040, with margins of error). Produced by a reproducible Snakemake workflow covering acquisition with SHA-256 checks, quality assessment, cleaning, integration and analysis.",
+  "url": "https://github.com/Nishaan134/NRG-IS477",
+  "codeRepository": "https://github.com/Nishaan134/NRG-IS477",
+  "version": "final-project",
+  "dateModified": "2026-12-06",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "creator": [
+    {"@type": "Person", "name": "Nishaan Chavla", "roleName": "Data integration"},
+    {"@type": "Person", "name": "Noah Eischen", "roleName": "Data acquisition"},
+    {"@type": "Person", "name": "Noah Cha-Price", "roleName": "Data analysis"}
+  ],
+  "keywords": [
+    "electricity prices", "residential electric heating", "household income", "American Community Survey",
+    "B25040", "EIA", "FRED", "C-CPI-U", "data curation", "data integration", "U.S. states"
+  ],
+  "temporalCoverage": "2010/2024",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States: 50 states (District of Columbia and territories excluded)"
+  },
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "price_cents_kwh", "description": "Average residential retail electricity price, nominal", "unitText": "cents per kilowatt-hour"},
+    {"@type": "PropertyValue", "name": "real_price_cents_kwh", "description": "Residential electricity price deflated with C-CPI-U to dollar_base_year dollars", "unitText": "cents per kilowatt-hour (2025 dollars)"},
+    {"@type": "PropertyValue", "name": "real_median_income", "description": "Real median household income", "unitText": "2025 C-CPI-U dollars"},
+    {"@type": "PropertyValue", "name": "share_electric_heat", "description": "Share of occupied housing units whose primary heating fuel is electricity", "unitText": "proportion (0-1)"},
+    {"@type": "PropertyValue", "name": "share_electric_heat_moe", "description": "90% margin of error of share_electric_heat", "unitText": "proportion (0-1)"}
+  ],
+  "isBasedOn": [
+    {"@type": "Dataset", "name": "EIA Open Data API v2: electricity/retail-sales (residential price, annual)", "url": "https://api.eia.gov/v2/electricity/retail-sales/data/", "creator": {"@type": "Organization", "name": "U.S. Energy Information Administration"}},
+    {"@type": "Dataset", "name": "EIA Electricity Data Browser: Average retail price of electricity (export of 2026-10-11)", "url": "https://www.eia.gov/electricity/data/browser/", "creator": {"@type": "Organization", "name": "U.S. Energy Information Administration"}},
+    {"@type": "Dataset", "name": "American Community Survey Table B25040: House Heating Fuel (1-year; 5-year for 2020)", "url": "https://api.census.gov/data.html", "creator": {"@type": "Organization", "name": "U.S. Census Bureau"}},
+    {"@type": "Dataset", "name": "Real Median Household Income by State (FRED series MEHOINUS<ST>A672N)", "url": "https://fred.stlouisfed.org/series/MEHOINUSILA672N", "creator": {"@type": "Organization", "name": "U.S. Census Bureau"}, "publisher": {"@type": "Organization", "name": "Federal Reserve Bank of St. Louis"}},
+    {"@type": "Dataset", "name": "Chained CPI for All Urban Consumers, All Items (SUUR0000SA0)", "url": "https://fred.stlouisfed.org/series/SUUR0000SA0", "creator": {"@type": "Organization", "name": "U.S. Bureau of Labor Statistics"}, "publisher": {"@type": "Organization", "name": "Federal Reserve Bank of St. Louis"}}
+  ],
+  "distribution": [
+    {"@type": "DataDownload", "name": "Integrated state-year table", "encodingFormat": "text/csv", "contentUrl": "https://github.com/Nishaan134/NRG-IS477/blob/main/data/processed/merged_state_year.csv"},
+    {"@type": "DataDownload", "name": "Data dictionary", "encodingFormat": "text/markdown", "contentUrl": "https://github.com/Nishaan134/NRG-IS477/blob/main/data/DATA_DICTIONARY.md"}
+  ]
+}
